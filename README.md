@@ -21,7 +21,7 @@ En el argot de las **BBS**, el **Norte Verde** era el norte de España, concreta
 
 Mi historia con los ordenadores empezó con un **8086**. Sin ayuda de nadie le configuré un módem y empecé mis pinitos en las comunicaciones conectándome a BBS como **Ciberlínea**, **Kender** y **F1**. Allí aprendí, pantalla a pantalla, lo que después sería internet.
 
-Cuando internet nació en España, allí estaba yo: **ARPANET**, **FidoNet**, **Gopher** y un largo etcétera de palabras que al principio no entendía… y que poco a poco empecé a entender. Estuve vinculado al **hack hispano de los años 80 y 90** y tuve la suerte de aprender ciberseguridad de los mejores de entonces.
+Cuando internet nació en España, allí estaba yo: **ARPANET**, **FidoNet**, **Gopher** y un largo etcétera de palabras que al principio no entendía… y que poco a poco empecé a entender. Estuve vinculado al **hack hispano de los años 80 y 90** y tuve la suerte de aprender ciberseguridad de los mejores de entonces. En IRC nunca fui Teutades, por eso mi Nick no te suena, pero si le preguntas a Goku o scitale por mí, te contestaran: La Rebeldía nunca se perdió. 
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
