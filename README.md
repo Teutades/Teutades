@@ -21,7 +21,7 @@ En el argot de las **BBS**, el **Norte Verde** era el norte de España, concreta
 
 Mi historia con los ordenadores empezó con un **8086**. Sin ayuda de nadie le configuré un módem y empecé mis pinitos en las comunicaciones conectándome a BBS como **Ciberlínea**, **Kender** y **F1**. Allí aprendí, pantalla a pantalla, lo que después sería internet.
 
-Cuando internet nació en España, allí estaba yo: **ARPANET**, **FidoNet**, **Gopher** y un largo etcétera de palabras que al principio no entendía… y que poco a poco empecé a entender. Estuve vinculado al **hack hispano de los años 80 y 90** y tuve la suerte de aprender ciberseguridad de los mejores de entonces. En IRC nunca fui Teutades, por eso mi Nick no te suena, pero si le preguntas a Goku o scitale por mí, te contestaran: La Rebeldía nunca se perdió. 
+Cuando internet nació en España, allí estaba yo: **ARPANET**, **FidoNet**, **Gopher** y un largo etcétera de palabras que al principio no entendía… y que poco a poco empecé a entender. Estuve vinculado al **hack hispano de los años 80 y 90** y tuve la suerte de aprender ciberseguridad de los mejores de entonces.
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
@@ -80,6 +80,12 @@ Sin buscadores, sin tutoriales en vídeo y sin IA: comunidad, paciencia y curios
 </details>
 
 ---
+
+## 🎓 Mis cursos y manuales
+
+| Proyecto | Qué contiene |
+|:--|:--|
+| [📚 **Cursos-IA**](https://github.com/Teutades/Cursos-IA) | Repositorio con mis cursos y manuales de IA, su documentación y scripts: IA para el comercio de proximidad (400 h), IA para comercio y PYME (400 h, 70 % práctico) y arquitectura local de IA en Debian 13 con SuiteCRM, n8n y Ollama. 🔒 Privado: contiene material del profesor con respuestas. |
 
 ## 🎲 ¿Por dónde quieres empezar?
 
