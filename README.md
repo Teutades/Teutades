@@ -1,15 +1,66 @@
-# Teutades
+<div align="center">
 
-Índice de mis repositorios organizado por temas (787 repositorios públicos, descripciones en español). Los forks indican su proyecto de origen.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c853,50:00b0ff,100:7c4dff&height=190&section=header&text=%C2%A1Hola!%20Soy%20Teutades%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20libre%20%C2%B7%20IA%20%C2%B7%20Ciberseguridad%20%C2%B7%20El%20Norte%20Verde%20%F0%9F%8C%B2&descAlignY=60&descSize=17" alt="Cabecera de Teutades" />
 
-## Ciberseguridad (199)
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=00C853&center=true&vCenter=true&width=760&lines=Ense%C3%B1ar+software+libre+es+sembrar+libertad+%F0%9F%8C%B1;Inteligencia+artificial+con+los+pies+en+la+tierra+%F0%9F%A4%96;Ciberseguridad%2C+automatizaci%C3%B3n+y+mucha+curiosidad+%F0%9F%94%90;787+repositorios+organizados+por+temas+%F0%9F%93%9A" alt="Texto animado" /></a>
 
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity
+> «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<details><summary>Ver repositorios</summary>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-787-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-144-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
+<a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-201-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
+<img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
+
+</div>
+
+---
+
+## 🎲 ¿Por dónde quieres empezar?
+
+Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo tienes también el índice completo desplegable, sin salir del perfil.
+
+| Tema | Tema | Tema |
+|:--|:--|:--|
+| [🛡️ **Ciberseguridad**<br><sub>199 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>144 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>72 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
+| [🧰 **Utilidades**<br><sub>67 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>65 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
+| [🌐 **Seguridad web**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security) | [💻 **Desarrollo web**<br><sub>29 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development) | [🎓 **Educación**<br><sub>26 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aeducation) |
+| [📊 **Ciencia de datos**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adata-science) | [🛜 **Redes**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Anetworking) | [⚙️ **DevOps**<br><sub>12 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adevops) |
+| [🤖 **Automatización**<br><sub>10 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aautomation) | [🐧 **Linux**<br><sub>9 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Alinux) | [🪟 **Windows**<br><sub>6 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Awindows) |
+| [📡 **Seguridad inalámbrica**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Awireless-security) | [🧩 **Ingeniería inversa**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Areverse-engineering) | [📱 **Desarrollo móvil**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Amobile-development) |
+| [🔌 **Hardware**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ahardware-hacking) | [🏁 **Benchmarks**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Abenchmarking) | [💶 **Finanzas**<br><sub>1 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Afinance) |
+| [🧬 **Forense digital**<br><sub>1 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adigital-forensics) | [🎮 **Videojuegos**<br><sub>1 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Agame-development) | [🧪 **Pruebas de software**<br><sub>1 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Asoftware-testing) |
+
+## ⭐ Proyectos propios destacados
+
+| Proyecto | Qué es |
+|:--|:--|
+| [soc-automation-generator](https://github.com/Teutades/soc-automation-generator) | Generador de scripts SOC para TheHive, Cortex, MISP y Wazuh. |
+| [FreeBuff](https://github.com/Teutades/FreeBuff) | Proyecto FreeBuff, sin descripción disponible. |
+| [soc2](https://github.com/Teutades/soc2) | Proyecto en TypeScript; descripción original no disponible. |
+| [Vulny-Code-Static-Analysis](https://github.com/Teutades/Vulny-Code-Static-Analysis) | Análisis estático de código vulnerable en PHP. |
+| [Wordpresscan](https://github.com/Teutades/Wordpresscan) | Escáner de WordPress escrito en Python, según su nombre. |
+| [DamnWebScanner](https://github.com/Teutades/DamnWebScanner) | Escáner web propio en Python, sin descripción disponible. |
+
+## 📈 Mi actividad en GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Teutades&show_icons=true&theme=tokyonight&hide_border=true&locale=es&count_private=false" alt="Estadísticas de GitHub de Teutades" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Teutades&layout=compact&theme=tokyonight&hide_border=true&locale=es&langs_count=8" alt="Lenguajes más usados" />
+
+<img src="https://streak-stats.demolab.com?user=Teutades&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
+
+</div>
+
+## 🧭 Índice completo por temas
+
+Despliega el tema que te interese. Cada repositorio lleva su descripción en español y, si es un fork, el enlace conserva su proyecto de origen en la descripción del repositorio.
+
+<details>
+<summary><b>🛡️ Ciberseguridad</b> — 199 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity">ver en GitHub</a></summary>
 
 - [1N3](https://github.com/Teutades/1N3) — Perfil de pentester senior, creador de Sn1per, con certificaciones OSCE, OSCP, CISSP y Security+.
-- [4n0n-BugHuntingV1.3](https://github.com/Teutades/4n0n-BugHuntingV1.3) — Herramienta de caza de errores para pruebas de penetración autorizadas.
+- [4n0n-BugHuntingV1.3](https://github.com/Teutades/4n0n-BugHuntingV1.3) — Fork de EastTimorGhostSecurity/4n0n-BugHuntingV1.3. Herramienta de caza de errores para pruebas de penetración autorizadas.
 - [4n0n-CCTV](https://github.com/Teutades/4n0n-CCTV) — Herramienta relacionada con cámaras CCTV.
 - [a-better-antivirus](https://github.com/Teutades/a-better-antivirus) — Detecta infostealers en Windows con contraseñas y carteras señuelo que congelan el malware que las toca.
 - [AD-AssessmentKit](https://github.com/Teutades/AD-AssessmentKit) — Scripts Bash para auditar Active Directory: LDAP, Kerberos, SMB y vulnerabilidades como Zerologon y PetitPotam.
@@ -62,7 +113,7 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Acybersecur
 - [eaphammer](https://github.com/Teutades/eaphammer) — Ataques evil twin contra redes WPA2-Enterprise y portales hostiles inalámbricos.
 - [Egy-Crack](https://github.com/Teutades/Egy-Crack) — Generador y crackeador de claves privadas de Ethereum.
 - [EHoney](https://github.com/Teutades/EHoney) — Honeypot sencillo de baja interacción con FTP, Telnet y web.
-- [EMAIL-NUKER-v2.0](https://github.com/Teutades/EMAIL-NUKER-v2.0) — Proyecto EMAIL-NUKER v2.0, sin descripción disponible.
+- [EMAIL-NUKER-v2.0](https://github.com/Teutades/EMAIL-NUKER-v2.0) — Fork de lpgpa/EMAIL-NUKER-v2.0. Proyecto EMAIL-NUKER v2.0, sin descripción disponible.
 - [emp3r0r](https://github.com/Teutades/emp3r0r) — Proyecto propio en Go; el nombre sugiere una herramienta de seguridad ofensiva.
 - [esp8266_deauther](https://github.com/Teutades/esp8266_deauther) — Ataques WiFi económicos con ESP8266.
 - [espoofer2](https://github.com/Teutades/espoofer2) — Herramienta para probar suplantación de correo y evadir SPF, DKIM y DMARC.
@@ -122,7 +173,7 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Acybersecur
 - [oss-fuzz](https://github.com/Teutades/oss-fuzz) — Fuzzing continuo para software de código abierto.
 - [oss-fuzz-vulns](https://github.com/Teutades/oss-fuzz-vulns) — Vulnerabilidades de OSS-Fuzz para la base de datos OSV.
 - [osv-scanner](https://github.com/Teutades/osv-scanner) — Escáner de vulnerabilidades en Go que usa los datos de OSV.
-- [osv.dev](https://github.com/Teutades/osv.dev) — Base de datos abierta de vulnerabilidades y servicio de clasificación.
+- [osv.dev](https://github.com/Teutades/osv.dev) — Fork de google/osv.dev. Base de datos abierta de vulnerabilidades y servicio de clasificación.
 - [owasp-mstg](https://github.com/Teutades/owasp-mstg) — Guía completa de pruebas de seguridad e ingeniería inversa de aplicaciones móviles (MSTG).
 - [oyente](https://github.com/Teutades/oyente) — Herramienta de análisis de contratos inteligentes.
 - [PAGASUS-PRO](https://github.com/Teutades/PAGASUS-PRO) — Kit ADB en Python para gestionar y auditar dispositivos Android propios.
@@ -210,11 +261,8 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Acybersecur
 
 </details>
 
-## Inteligencia artificial (144)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🤖 Inteligencia artificial</b> — 144 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
 
 - [500-AI-Agents-Projects](https://github.com/Teutades/500-AI-Agents-Projects) — Colección de 500 casos de uso de agentes de IA en salud, finanzas, educación y comercio, con proyectos abiertos.
 - [abacusai-bot](https://github.com/Teutades/abacusai-bot) — Agentes personales gratuitos y de código abierto para aplicaciones de mensajería, herramientas y servicios.
@@ -330,9 +378,9 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Aartificial
 - [repomix](https://github.com/Teutades/repomix) — Empaqueta un repositorio completo en un solo archivo listo para modelos de lenguaje y herramientas de IA.
 - [ResponsibleNLP](https://github.com/Teutades/ResponsibleNLP) — Repositorio de investigación sobre NLP responsable en Meta.
 - [saxml](https://github.com/Teutades/saxml) — Proyecto de Google sin descripción disponible.
-- [seedance2.0-rehber](https://github.com/Teutades/seedance2.0-rehber) — Guía en turco de prompts multiplanos para Seedance 2.0, con plantillas y flujo de storyboard.
+- [seedance2.0-rehber](https://github.com/Teutades/seedance2.0-rehber) — Fork de sarpstar/seedance2.0-rehber. Guía en turco de prompts multiplanos para Seedance 2.0, con plantillas y flujo de storyboard.
 - [segment-anything](https://github.com/Teutades/segment-anything) — Código de inferencia del modelo Segment Anything (SAM), checkpoints y notebooks de ejemplo.
-- [SenseNova-6.8-Code2Video](https://github.com/Teutades/SenseNova-6.8-Code2Video) — Primer modelo abierto para crear vídeos mediante código.
+- [SenseNova-6.8-Code2Video](https://github.com/Teutades/SenseNova-6.8-Code2Video) — Fork de OpenSenseNova/SenseNova-6.8-Code2Video. Primer modelo abierto para crear vídeos mediante código.
 - [seqio](https://github.com/Teutades/seqio) — Conjuntos de datos por tareas, preprocesamiento y evaluación para modelos de secuencias.
 - [SimulEval](https://github.com/Teutades/SimulEval) — Kit general de evaluación para traducción simultánea.
 - [skills](https://github.com/Teutades/skills) — Repositorio público de habilidades para agentes.
@@ -363,11 +411,8 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Aartificial
 
 </details>
 
-## Pentesting (72)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Apentesting
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🎯 Pentesting</b> — 72 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Apentesting">ver en GitHub</a></summary>
 
 - [AcuAutomate](https://github.com/Teutades/AcuAutomate) — Herramienta CLI no oficial de Acunetix para pentesting automatizado y caza de fallos en alcances grandes.
 - [Airattackit](https://github.com/Teutades/Airattackit) — Marco automatizado de ataques a redes inalámbricas.
@@ -392,7 +437,7 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Apentesting
 - [dronesploit](https://github.com/Teutades/dronesploit) — Consola marco para pruebas de penetración en drones.
 - [Egyport](https://github.com/Teutades/Egyport) — Escáner avanzado de puertos.
 - [EyeWitness](https://github.com/Teutades/EyeWitness) — Captura sitios web, muestra cabeceras del servidor e identifica credenciales por defecto si es posible.
-- [fikrado.py](https://github.com/Teutades/fikrado.py) — Script de herramientas de hacking de Facebook, rápido y fácil de usar.
+- [fikrado.py](https://github.com/Teutades/fikrado.py) — Fork de fikrado/fikrado.py. Script de herramientas de hacking de Facebook, rápido y fácil de usar.
 - [fsociety](https://github.com/Teutades/fsociety) — Paquete de herramientas de hacking y marco de pruebas de penetración.
 - [GH05T-INSTA](https://github.com/Teutades/GH05T-INSTA) — Herramienta de fuerza bruta para Instagram.
 - [GOAD](https://github.com/Teutades/GOAD) — Laboratorio vulnerable de Active Directory para practicar ataques.
@@ -404,7 +449,7 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Apentesting
 - [LinEnum](https://github.com/Teutades/LinEnum) — Enumeración local de Linux y comprobaciones de escalada de privilegios mediante scripts.
 - [linsetmv1-2](https://github.com/Teutades/linsetmv1-2) — Linset, herramienta de phishing WPA/WPA2 (evil twin).
 - [metasploit-framework](https://github.com/Teutades/metasploit-framework) — Framework Metasploit de pruebas de penetración y explotación.
-- [Mr.-CrackBot-AI-Nano](https://github.com/Teutades/Mr.-CrackBot-AI-Nano) — Pentesting con IA en Jetson Nano: cracking de contraseñas por GPU y captura de handshakes Wi-Fi.
+- [Mr.-CrackBot-AI-Nano](https://github.com/Teutades/Mr.-CrackBot-AI-Nano) — Fork de salvadordata/Mr.-CrackBot-AI-Nano. Pentesting con IA en Jetson Nano: cracking de contraseñas por GPU y captura de handshakes Wi-Fi.
 - [msfvenom-gui](https://github.com/Teutades/msfvenom-gui) — Herramienta gráfica para crear payloads con msfvenom.
 - [NetExec](https://github.com/Teutades/NetExec) — Herramienta de ejecución en red para operaciones de seguridad.
 - [nexphisher](https://github.com/Teutades/nexphisher) — Herramienta avanzada de phishing.
@@ -436,7 +481,7 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Apentesting
 - [vucsa](https://github.com/Teutades/vucsa) — Aplicación cliente-servidor vulnerable en Java para aprender pentesting de clientes gruesos.
 - [WebMap](https://github.com/Teutades/WebMap) — Panel web y generación de informes para Nmap.
 - [wifi-hacker](https://github.com/Teutades/wifi-hacker) — Script para atacar conexiones wifi con herramientas de Kali: WEP, WPS, WPA y WPA2.
-- [wifi-pumpkin-v3.0](https://github.com/Teutades/wifi-pumpkin-v3.0) — Ataque MITM avanzado con punto de acceso falso.
+- [wifi-pumpkin-v3.0](https://github.com/Teutades/wifi-pumpkin-v3.0) — Fork de swagkarna/wifi-pumpkin-v3.0. Ataque MITM avanzado con punto de acceso falso.
 - [WiFiBroot](https://github.com/Teutades/WiFiBroot) — Herramienta de pentesting wifi WPA/WPA2: captura handshake y PMKID y crackea.
 - [WinFiHack](https://github.com/Teutades/WinFiHack) — Utilidad Windows de fuerza bruta wifi sin dependencias externas.
 - [WPA-Attack](https://github.com/Teutades/WPA-Attack) — Rompe redes WPA y WPA2 fácilmente con un solo comando.
@@ -444,11 +489,8 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Apentesting
 
 </details>
 
-## Utilidades (67)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Autilities
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🧰 Utilidades</b> — 67 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Autilities">ver en GitHub</a></summary>
 
 - [ADB-Toolkit](https://github.com/Teutades/ADB-Toolkit) — Kit de herramientas en shell para trabajar con ADB en dispositivos Android.
 - [anew](https://github.com/Teutades/anew) — Añade líneas nuevas a archivos omitiendo duplicados.
@@ -520,11 +562,8 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Autilities
 
 </details>
 
-## Red team (65)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Ared-team
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🔴 Red team</b> — 65 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Ared-team">ver en GitHub</a></summary>
 
 - [AggressorAssessor](https://github.com/Teutades/AggressorAssessor) — Scripts Aggressor para las fases de un test de penetración o evaluación red team.
 - [AM0N-Eye](https://github.com/Teutades/AM0N-Eye) — Proyecto AM0N-Eye orientado a equipo rojo.
@@ -594,11 +633,59 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Ared-team
 
 </details>
 
-## Seguridad web (45)
+<details>
+<summary><b>🔎 OSINT</b> — 45 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aosint">ver en GitHub</a></summary>
 
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security
+- [Aline](https://github.com/Teutades/Aline) — Automatizador de dorks para búsquedas avanzadas.
+- [anonymous_identity](https://github.com/Teutades/anonymous_identity) — Extrae de forma anónima identidades generadas desde un generador de nombres falsos.
+- [Argus](https://github.com/Teutades/Argus) — Kit completo de recopilación de información para OSINT y reconocimiento.
+- [assetfinder](https://github.com/Teutades/assetfinder) — Encuentra dominios y subdominios relacionados con un dominio dado.
+- [BloodCat](https://github.com/Teutades/BloodCat) — Detecta cámaras IP expuestas, con filtrado por país y región y visualización en mapa interactivo.
+- [chaos2](https://github.com/Teutades/chaos2) — Utilidad para escaneo de IP de origen, desarrollada con ChatGPT.
+- [dnsgrep](https://github.com/Teutades/dnsgrep) — Busca rápidamente en grandes conjuntos de datos DNS.
+- [email2phonenumber](https://github.com/Teutades/email2phonenumber) — Herramienta en Python para relacionar un correo electrónico con un número de teléfono, según su nombre.
+- [FILE-CLONE](https://github.com/Teutades/FILE-CLONE) — Clonación de identificadores de Facebook mediante archivos.
+- [GDorks](https://github.com/Teutades/GDorks) — Lista de Google dorks con más de 320 categorías para descubrir recursos ocultos en internet.
+- [GeoSentinel](https://github.com/Teutades/GeoSentinel) — Plataforma geoespacial que sigue movimientos globales, rutas de barcos y vuelos en tiempo real.
+- [ghostig](https://github.com/Teutades/ghostig) — Herramienta CLI ligera para recopilar inteligencia OSINT pública de perfiles de Instagram.
+- [GitFive](https://github.com/Teutades/GitFive) — Herramienta OSINT para investigar perfiles de GitHub.
+- [GOOGLE-LINK-COLLECTOR](https://github.com/Teutades/GOOGLE-LINK-COLLECTOR) — Recopilador de enlaces mediante scraping de Google.
+- [HackWebTool](https://github.com/Teutades/HackWebTool) — Utilidades web: bypass de Cloudflare, FindPerson y generador de IP.
+- [hound](https://github.com/Teutades/hound) — Herramienta ligera de recopilación de información y captura de coordenadas GPS exactas.
+- [INFO-X](https://github.com/Teutades/INFO-X) — Herramienta de recopilación de información sobre IP, correo electrónico y números de teléfono.
+- [Internet-OSINT](https://github.com/Teutades/Internet-OSINT) — Recursos para ampliar la búsqueda OSINT y descubrir más información en internet.
+- [IP-Address-API](https://github.com/Teutades/IP-Address-API) — API de IP: propietario, ubicación y si es centro de datos, VPN, proxy, Tor o abusador.
+- [ip-logger](https://github.com/Teutades/ip-logger) — Acortador de enlaces centrado en registrar IP y agente de usuario.
+- [IP-Tracker](https://github.com/Teutades/IP-Tracker) — Rastrea direcciones IP y obtiene su información; desarrollado para Linux.
+- [leaker](https://github.com/Teutades/leaker) — Herramienta pasiva de enumeración de filtraciones y credenciales expuestas.
+- [mailExtractor](https://github.com/Teutades/mailExtractor) — Extractor de correos electrónicos mediante dorks.
+- [mapsdumper](https://github.com/Teutades/mapsdumper) — Vuelca detalles de lugares de Google Maps: teléfono, correo, sitio web y reseñas.
+- [Metafind](https://github.com/Teutades/Metafind) — Herramienta para extraer metadatos de un dominio.
+- [Mr.Holmes](https://github.com/Teutades/Mr.Holmes) — Fork de Lucksi/Mr.Holmes. Herramienta OSINT completa.
+- [NetSoc_OSINT](https://github.com/Teutades/NetSoc_OSINT) — Extrae información de cuentas en redes sociales sin usar cuenta propia ni API.
+- [Osintgram](https://github.com/Teutades/Osintgram) — Herramienta CLI OSINT que automatiza la recolección de datos públicos de perfiles de Instagram.
+- [Phunter](https://github.com/Teutades/Phunter) — Herramienta OSINT para obtener información a partir de un número de teléfono.
+- [poastal](https://github.com/Teutades/poastal) — Herramienta OSINT de correo electrónico.
+- [recon-ng](https://github.com/Teutades/recon-ng) — Herramienta OSINT para reducir el tiempo de recopilación de información de fuentes abiertas.
+- [SatIntel-1](https://github.com/Teutades/SatIntel-1) — Herramienta OSINT de satélites: telemetría, predicciones orbitales y análisis de TLE.
+- [Shadowbroker](https://github.com/Teutades/Shadowbroker) — Plataforma de inteligencia geoespacial en tiempo real para seguimiento global.
+- [SherlockLinux](https://github.com/Teutades/SherlockLinux) — Distribución para OSINT basada en Debian 12.
+- [shodan-eye](https://github.com/Teutades/shodan-eye) — Recopila información de dispositivos conectados a internet mediante palabras clave en Shodan.
+- [Social-Media-OSINT-Tools-Collection](https://github.com/Teutades/Social-Media-OSINT-Tools-Collection) — Colección de herramientas OSINT útiles para redes sociales (SOCINT).
+- [spiderfoot](https://github.com/Teutades/spiderfoot) — Herramienta de automatización OSINT para inteligencia de amenazas y mapa de superficie de ataque.
+- [subfinder](https://github.com/Teutades/subfinder) — Herramienta rápida de enumeración pasiva de subdominios.
+- [Telerecon](https://github.com/Teutades/Telerecon) — Marco de reconocimiento para investigar Telegram.
+- [uncover](https://github.com/Teutades/uncover) — Descubre rápidamente hosts expuestos en internet usando varios motores de búsqueda.
+- [waybackurls](https://github.com/Teutades/waybackurls) — Obtiene todas las URL que la Wayback Machine conoce de un dominio.
+- [web-check](https://github.com/Teutades/web-check) — Herramienta OSINT todo en uno para analizar cualquier sitio web.
+- [webkiller](https://github.com/Teutades/webkiller) — Herramienta en Python de recopilación de información.
+- [WebSift](https://github.com/Teutades/WebSift) — Herramienta OSINT que extrae correos, teléfonos y enlaces sociales de sitios web.
+- [WhatsOSINT](https://github.com/Teutades/WhatsOSINT) — Automatiza la recopilación OSINT desde números de WhatsApp: estado, foto y otros datos.
 
-<details><summary>Ver repositorios</summary>
+</details>
+
+<details>
+<summary><b>🌐 Seguridad web</b> — 45 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security">ver en GitHub</a></summary>
 
 - [Airi](https://github.com/Teutades/Airi) — Buscador de parámetros de entrada ocultos.
 - [airixss](https://github.com/Teutades/airixss) — Encuentra vulnerabilidades XSS durante el reconocimiento web.
@@ -648,75 +735,18 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Aweb-securi
 
 </details>
 
-## OSINT (45)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Aosint
-
-<details><summary>Ver repositorios</summary>
-
-- [Aline](https://github.com/Teutades/Aline) — Automatizador de dorks para búsquedas avanzadas.
-- [anonymous_identity](https://github.com/Teutades/anonymous_identity) — Extrae de forma anónima identidades generadas desde un generador de nombres falsos.
-- [Argus](https://github.com/Teutades/Argus) — Kit completo de recopilación de información para OSINT y reconocimiento.
-- [assetfinder](https://github.com/Teutades/assetfinder) — Encuentra dominios y subdominios relacionados con un dominio dado.
-- [BloodCat](https://github.com/Teutades/BloodCat) — Detecta cámaras IP expuestas, con filtrado por país y región y visualización en mapa interactivo.
-- [chaos2](https://github.com/Teutades/chaos2) — Utilidad para escaneo de IP de origen, desarrollada con ChatGPT.
-- [dnsgrep](https://github.com/Teutades/dnsgrep) — Busca rápidamente en grandes conjuntos de datos DNS.
-- [email2phonenumber](https://github.com/Teutades/email2phonenumber) — Herramienta en Python para relacionar un correo electrónico con un número de teléfono, según su nombre.
-- [FILE-CLONE](https://github.com/Teutades/FILE-CLONE) — Clonación de identificadores de Facebook mediante archivos.
-- [GDorks](https://github.com/Teutades/GDorks) — Lista de Google dorks con más de 320 categorías para descubrir recursos ocultos en internet.
-- [GeoSentinel](https://github.com/Teutades/GeoSentinel) — Plataforma geoespacial que sigue movimientos globales, rutas de barcos y vuelos en tiempo real.
-- [ghostig](https://github.com/Teutades/ghostig) — Herramienta CLI ligera para recopilar inteligencia OSINT pública de perfiles de Instagram.
-- [GitFive](https://github.com/Teutades/GitFive) — Herramienta OSINT para investigar perfiles de GitHub.
-- [GOOGLE-LINK-COLLECTOR](https://github.com/Teutades/GOOGLE-LINK-COLLECTOR) — Recopilador de enlaces mediante scraping de Google.
-- [HackWebTool](https://github.com/Teutades/HackWebTool) — Utilidades web: bypass de Cloudflare, FindPerson y generador de IP.
-- [hound](https://github.com/Teutades/hound) — Herramienta ligera de recopilación de información y captura de coordenadas GPS exactas.
-- [INFO-X](https://github.com/Teutades/INFO-X) — Herramienta de recopilación de información sobre IP, correo electrónico y números de teléfono.
-- [Internet-OSINT](https://github.com/Teutades/Internet-OSINT) — Recursos para ampliar la búsqueda OSINT y descubrir más información en internet.
-- [IP-Address-API](https://github.com/Teutades/IP-Address-API) — API de IP: propietario, ubicación y si es centro de datos, VPN, proxy, Tor o abusador.
-- [ip-logger](https://github.com/Teutades/ip-logger) — Acortador de enlaces centrado en registrar IP y agente de usuario.
-- [IP-Tracker](https://github.com/Teutades/IP-Tracker) — Rastrea direcciones IP y obtiene su información; desarrollado para Linux.
-- [leaker](https://github.com/Teutades/leaker) — Herramienta pasiva de enumeración de filtraciones y credenciales expuestas.
-- [mailExtractor](https://github.com/Teutades/mailExtractor) — Extractor de correos electrónicos mediante dorks.
-- [mapsdumper](https://github.com/Teutades/mapsdumper) — Vuelca detalles de lugares de Google Maps: teléfono, correo, sitio web y reseñas.
-- [Metafind](https://github.com/Teutades/Metafind) — Herramienta para extraer metadatos de un dominio.
-- [Mr.Holmes](https://github.com/Teutades/Mr.Holmes) — Herramienta OSINT completa.
-- [NetSoc_OSINT](https://github.com/Teutades/NetSoc_OSINT) — Extrae información de cuentas en redes sociales sin usar cuenta propia ni API.
-- [Osintgram](https://github.com/Teutades/Osintgram) — Herramienta CLI OSINT que automatiza la recolección de datos públicos de perfiles de Instagram.
-- [Phunter](https://github.com/Teutades/Phunter) — Herramienta OSINT para obtener información a partir de un número de teléfono.
-- [poastal](https://github.com/Teutades/poastal) — Herramienta OSINT de correo electrónico.
-- [recon-ng](https://github.com/Teutades/recon-ng) — Herramienta OSINT para reducir el tiempo de recopilación de información de fuentes abiertas.
-- [SatIntel-1](https://github.com/Teutades/SatIntel-1) — Herramienta OSINT de satélites: telemetría, predicciones orbitales y análisis de TLE.
-- [Shadowbroker](https://github.com/Teutades/Shadowbroker) — Plataforma de inteligencia geoespacial en tiempo real para seguimiento global.
-- [SherlockLinux](https://github.com/Teutades/SherlockLinux) — Distribución para OSINT basada en Debian 12.
-- [shodan-eye](https://github.com/Teutades/shodan-eye) — Recopila información de dispositivos conectados a internet mediante palabras clave en Shodan.
-- [Social-Media-OSINT-Tools-Collection](https://github.com/Teutades/Social-Media-OSINT-Tools-Collection) — Colección de herramientas OSINT útiles para redes sociales (SOCINT).
-- [spiderfoot](https://github.com/Teutades/spiderfoot) — Herramienta de automatización OSINT para inteligencia de amenazas y mapa de superficie de ataque.
-- [subfinder](https://github.com/Teutades/subfinder) — Herramienta rápida de enumeración pasiva de subdominios.
-- [Telerecon](https://github.com/Teutades/Telerecon) — Marco de reconocimiento para investigar Telegram.
-- [uncover](https://github.com/Teutades/uncover) — Descubre rápidamente hosts expuestos en internet usando varios motores de búsqueda.
-- [waybackurls](https://github.com/Teutades/waybackurls) — Obtiene todas las URL que la Wayback Machine conoce de un dominio.
-- [web-check](https://github.com/Teutades/web-check) — Herramienta OSINT todo en uno para analizar cualquier sitio web.
-- [webkiller](https://github.com/Teutades/webkiller) — Herramienta en Python de recopilación de información.
-- [WebSift](https://github.com/Teutades/WebSift) — Herramienta OSINT que extrae correos, teléfonos y enlaces sociales de sitios web.
-- [WhatsOSINT](https://github.com/Teutades/WhatsOSINT) — Automatiza la recopilación OSINT desde números de WhatsApp: estado, foto y otros datos.
-
-</details>
-
-## Desarrollo web (29)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>💻 Desarrollo web</b> — 29 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development">ver en GitHub</a></summary>
 
 - [accompanist](https://github.com/Teutades/accompanist) — Colección de bibliotecas de extensión para Jetpack Compose.
 - [aoss-springboot-sample-starter-project](https://github.com/Teutades/aoss-springboot-sample-starter-project) — Aplicación Spring Boot de ejemplo en Java que descarga paquetes de Assured OSS y de código abierto.
 - [curl-to-go](https://github.com/Teutades/curl-to-go) — Convierte comandos curl a código Go en el navegador.
 - [dogehouse](https://github.com/Teutades/dogehouse) — Aplicación de conversaciones de voz en salas.
 - [dynamically-changing-puppeteer-proxies](https://github.com/Teutades/dynamically-changing-puppeteer-proxies) — Tutorial para cambiar proxies en Chrome con Puppeteer sin reiniciar el navegador.
-- [eth-sri.github.io](https://github.com/Teutades/eth-sri.github.io) — Sitio web del grupo SRI.
+- [eth-sri.github.io](https://github.com/Teutades/eth-sri.github.io) — Fork de eth-sri/eth-sri.github.io. Sitio web del grupo SRI.
 - [etherpad-lite](https://github.com/Teutades/etherpad-lite) — Etherpad: editor de documentos colaborativo en tiempo real.
 - [etherpad-lite-client](https://github.com/Teutades/etherpad-lite-client) — Cliente PHP para la API HTTP de Etherpad Lite.
-- [finishingtouchautos.co.uk](https://github.com/Teutades/finishingtouchautos.co.uk) — Código fuente de un sitio web de automoción, según su nombre.
+- [finishingtouchautos.co.uk](https://github.com/Teutades/finishingtouchautos.co.uk) — Fork de tomnomnom/finishingtouchautos.co.uk. Código fuente de un sitio web de automoción, según su nombre.
 - [GoogleScraper](https://github.com/Teutades/GoogleScraper) — Módulo Python para raspar buscadores como Google, Yandex, Bing y DuckDuckGo, con red asíncrona.
 - [hexstrike-website](https://github.com/Teutades/hexstrike-website) — Sitio web del proyecto HexStrike.
 - [KodExplorer](https://github.com/Teutades/KodExplorer) — Gestor de archivos web e IDE/editor de código en el navegador.
@@ -727,24 +757,21 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Aweb-develo
 - [remotion](https://github.com/Teutades/remotion) — Crea vídeos programáticamente con React.
 - [reverse-proxy](https://github.com/Teutades/reverse-proxy) — Kit para desarrollar proxies inversos HTTP de alto rendimiento (YARP).
 - [s4vitar.github.io](https://github.com/Teutades/s4vitar.github.io) — Sitio web personal en HTML publicado con GitHub Pages.
-- [sbt.org.uk](https://github.com/Teutades/sbt.org.uk) — Código fuente de un sitio web.
+- [sbt.org.uk](https://github.com/Teutades/sbt.org.uk) — Fork de tomnomnom/sbt.org.uk. Código fuente de un sitio web.
 - [se-scraper](https://github.com/Teutades/se-scraper) — Módulo JavaScript de scraping con Puppeteer para muchos buscadores.
-- [silentchainai.github.io](https://github.com/Teutades/silentchainai.github.io) — Sitio web y documentación del proyecto SILENTCHAIN.
+- [silentchainai.github.io](https://github.com/Teutades/silentchainai.github.io) — Fork de silentchainai/silentchainai.github.io. Sitio web y documentación del proyecto SILENTCHAIN.
 - [site-kit-wp](https://github.com/Teutades/site-kit-wp) — Site Kit: solución integral para que usuarios de WordPress aprovechen los servicios de Google en la web.
 - [struktur](https://github.com/Teutades/struktur) — Módulo que extrae información estructurada de un HTML renderizado y la devuelve en JSON.
 - [SVG-Captcha](https://github.com/Teutades/SVG-Captcha) — Biblioteca PHP de captcha SVG, rápida y sin software de terceros.
-- [tomhudson.co.uk](https://github.com/Teutades/tomhudson.co.uk) — Código fuente de un sitio web personal.
-- [tomnomnom.github.io](https://github.com/Teutades/tomnomnom.github.io) — Sitio de GitHub Pages de tomnomnom.
+- [tomhudson.co.uk](https://github.com/Teutades/tomhudson.co.uk) — Fork de tomnomnom/tomhudson.co.uk. Código fuente de un sitio web personal.
+- [tomnomnom.github.io](https://github.com/Teutades/tomnomnom.github.io) — Fork de tomnomnom/tomnomnom.github.io. Sitio de GitHub Pages de tomnomnom.
 - [vumeter](https://github.com/Teutades/vumeter) — Pequeña visualización de vúmetro con canvas HTML.
 - [webvm](https://github.com/Teutades/webvm) — Máquina virtual para la web.
 
 </details>
 
-## Formación (26)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Aeducation
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🎓 Educación</b> — 26 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aeducation">ver en GitHub</a></summary>
 
 - [ai-engineering-interview-questions-company-wise](https://github.com/Teutades/ai-engineering-interview-questions-company-wise) — Preguntas y respuestas para entrevistas de ingeniería de IA por empresa.
 - [articulos](https://github.com/Teutades/articulos) — Artículos relacionados con la ciberseguridad y el hacking.
@@ -775,11 +802,8 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Aeducation
 
 </details>
 
-## Datos (22)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Adata-science
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>📊 Ciencia de datos</b> — 22 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Adata-science">ver en GitHub</a></summary>
 
 - [balance](https://github.com/Teutades/balance) — Paquete de Python para trabajar con muestras sesgadas e inferir resultados sobre una población objetivo.
 - [baspacho](https://github.com/Teutades/baspacho) — Solucionador directo de matrices SPD dispersas para optimización no lineal, con Cholesky y CUDA.
@@ -806,11 +830,8 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Adata-scien
 
 </details>
 
-## Redes (22)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Anetworking
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🛜 Redes</b> — 22 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Anetworking">ver en GitHub</a></summary>
 
 - [Blacksmith](https://github.com/Teutades/Blacksmith) — Entornos para replicar redes pequeñas y desplegar aplicaciones.
 - [DNSWatch](https://github.com/Teutades/DNSWatch) — Herramienta en Python para rastrear y analizar el tráfico DNS en la red.
@@ -828,20 +849,17 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Anetworking
 - [NMAP-Scanner](https://github.com/Teutades/NMAP-Scanner) — Escáner con Nmap pensado para principiantes que aún no conocen su potencial.
 - [phpwol](https://github.com/Teutades/phpwol) — Wake on LAN para PHP.
 - [proxy-chain](https://github.com/Teutades/proxy-chain) — Servidor proxy en Node.js con SSL, autenticación y encadenado de proxies upstream.
-- [proxy.py](https://github.com/Teutades/proxy.py) — Servidor proxy HTTP ligero en Python con soporte de WebSockets.
+- [proxy.py](https://github.com/Teutades/proxy.py) — Fork de NikolaiT/proxy.py. Servidor proxy HTTP ligero en Python con soporte de WebSockets.
 - [QCSuper](https://github.com/Teutades/QCSuper) — Herramienta para teléfonos y módems Qualcomm que captura tramas de radio 2G, 3G y 4G.
 - [wag](https://github.com/Teutades/wag) — Autenticación en dos factores sencilla para WireGuard.
-- [wag-vpn.github.io](https://github.com/Teutades/wag-vpn.github.io) — Página de documentación de Wag VPN.
+- [wag-vpn.github.io](https://github.com/Teutades/wag-vpn.github.io) — Fork de NHAS/wag-vpn.github.io. Página de documentación de Wag VPN.
 - [WPA2-Wireless-Network-LabVIEW-FPGA-Testing](https://github.com/Teutades/WPA2-Wireless-Network-LabVIEW-FPGA-Testing) — Pruebas de red inalámbrica WPA2 con LabVIEW y FPGA.
 - [zardaxt](https://github.com/Teutades/zardaxt) — Huella pasiva TCP/IP para descubrir qué sistemas operativos usan realmente tus clientes.
 
 </details>
 
-## DevOps (12)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Adevops
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>⚙️ DevOps</b> — 12 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Adevops">ver en GitHub</a></summary>
 
 - [ansible-hardening](https://github.com/Teutades/ansible-hardening) — Endurecimiento de sistemas mediante Ansible.
 - [ansible-play](https://github.com/Teutades/ansible-play) — Experimentos y pruebas con Ansible.
@@ -858,11 +876,8 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Adevops
 
 </details>
 
-## Automatización (10)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Aautomation
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🤖 Automatización</b> — 10 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aautomation">ver en GitHub</a></summary>
 
 - [bats](https://github.com/Teutades/bats) — Sistema de pruebas automatizadas para scripts Bash.
 - [codigo_facilito_downloader](https://github.com/Teutades/codigo_facilito_downloader) — Descarga automatizada de cursos de Código Facilito.
@@ -877,11 +892,8 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Aautomation
 
 </details>
 
-## Linux (9)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Alinux
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🐧 Linux</b> — 9 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Alinux">ver en GitHub</a></summary>
 
 - [8812au-20210820](https://github.com/Teutades/8812au-20210820) — Controlador Linux para adaptadores WiFi USB con chipset RTL8812AU.
 - [ARCH-KDE6-Customizer](https://github.com/Teutades/ARCH-KDE6-Customizer) — Personalización del entorno KDE en Arch Linux.
@@ -895,11 +907,8 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Alinux
 
 </details>
 
-## Windows (6)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Awindows
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🪟 Windows</b> — 6 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Awindows">ver en GitHub</a></summary>
 
 - [APIHookingDetector](https://github.com/Teutades/APIHookingDetector) — Detecta qué API nativas de Windows (NtAPI) están interceptadas.
 - [Editar-Hosts](https://github.com/Teutades/Editar-Hosts) — Forma sencilla de añadir y eliminar entradas del archivo hosts de Windows.
@@ -910,97 +919,80 @@ Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Awindows
 
 </details>
 
-## Seguridad inalámbrica (2)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Awireless-security
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>📡 Seguridad inalámbrica</b> — 2 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Awireless-security">ver en GitHub</a></summary>
 
 - [pmkidcracker](https://github.com/Teutades/pmkidcracker) — Herramienta para crackear claves WPA2 con PMKID sin clientes ni desautenticación.
 - [wpa2own](https://github.com/Teutades/wpa2own) — Usa Hashcat para crackear contraseñas WPA2 PSK.
 
 </details>
 
-## Ingeniería inversa (2)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Areverse-engineering
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🧩 Ingeniería inversa</b> — 2 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Areverse-engineering">ver en GitHub</a></summary>
 
 - [REDasm](https://github.com/Teutades/REDasm) — Desensamblador de código abierto.
 - [tiny_tracer](https://github.com/Teutades/tiny_tracer) — Herramienta Pin para rastrear llamadas a API.
 
 </details>
 
-## Desarrollo móvil (2)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Amobile-development
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>📱 Desarrollo móvil</b> — 2 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Amobile-development">ver en GitHub</a></summary>
 
 - [android-fhir](https://github.com/Teutades/android-fhir) — SDK Kotlin para apps sanitarias Android sin conexión con estándar HL7 FHIR.
 - [horologist](https://github.com/Teutades/horologist) — Bibliotecas que complementan Wear OS con funciones comunes aún no disponibles para desarrolladores.
 
 </details>
 
-## Hardware (2)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Ahardware-hacking
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🔌 Hardware</b> — 2 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Ahardware-hacking">ver en GitHub</a></summary>
 
 - [BadUSB-Cable](https://github.com/Teutades/BadUSB-Cable) — Cable BadUSB basado en microcontrolador ATtiny85.
 - [WHID_Toolkit](https://github.com/Teutades/WHID_Toolkit) — Script sencillo para el inyector WHID, un rubber ducky por wifi.
 
 </details>
 
-## Benchmarks (2)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Abenchmarking
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🏁 Benchmarks</b> — 2 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Abenchmarking">ver en GitHub</a></summary>
 
 - [distbench](https://github.com/Teutades/distbench) — Benchmark para evaluar pilas de llamadas a procedimientos remotos (RPC) en centros de datos.
 - [FAMBench](https://github.com/Teutades/FAMBench) — Benchmarks para capturar cargas de trabajo importantes.
 
 </details>
 
-## Finanzas (1)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Afinance
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>💶 Finanzas</b> — 1 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Afinance">ver en GitHub</a></summary>
 
 - [sdk](https://github.com/Teutades/sdk) — Kit de desarrollo de software de Enzyme Finance.
 
 </details>
 
-## Forense digital (1)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Adigital-forensics
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🧬 Forense digital</b> — 1 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Adigital-forensics">ver en GitHub</a></summary>
 
 - [AvillaForensics](https://github.com/Teutades/AvillaForensics) — Avilla Forensics 3.0, herramienta forense móvil gratuita.
 
 </details>
 
-## Videojuegos (1)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Agame-development
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🎮 Videojuegos</b> — 1 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Agame-development">ver en GitHub</a></summary>
 
 - [estella](https://github.com/Teutades/estella) — Motor de juegos 2D y 3D rápido con SDK TypeScript, núcleo C++/WebAssembly y editor visual.
 
 </details>
 
-## Pruebas de software (1)
-
-Ver por topic: https://github.com/Teutades?tab=repositories&q=topic%3Asoftware-testing
-
-<details><summary>Ver repositorios</summary>
+<details>
+<summary><b>🧪 Pruebas de software</b> — 1 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Asoftware-testing">ver en GitHub</a></summary>
 
 - [googletest-rust](https://github.com/Teutades/googletest-rust) — Biblioteca de pruebas unitarias en Rust con aserciones y fixtures, inspirada en googletest.
 
 </details>
+
+---
+
+<div align="center">
+
+🌱 **Software libre, curiosidad y aprendizaje continuo desde El Norte Verde.** 🌲
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c4dff,50:00b0ff,100:00c853&height=110&section=footer&animation=fadeIn" alt="Pie de página" />
+
+</div>
