@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c853,50:00b0ff,100:7c4dff&height=190&section=header&text=%C2%A1Hola!%20Soy%20Teutades%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20libre%20%C2%B7%20IA%20%C2%B7%20Ciberseguridad%20%C2%B7%20El%20Norte%20Verde%20%F0%9F%8C%B2&descAlignY=60&descSize=17" alt="Cabecera de Teutades" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:004d40,45:00c853,75:00b0ff,100:7c4dff&height=210&section=header&text=TEUTADES&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desde%20el%20Norte%20Verde%20%F0%9F%8C%B2%20%C2%B7%20Del%208086%20a%20la%20IA&descAlignY=58&descSize=18" alt="Teutades, desde el Norte Verde" />
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=00C853&center=true&vCenter=true&width=760&lines=Ense%C3%B1ar+software+libre+es+sembrar+libertad+%F0%9F%8C%B1;Inteligencia+artificial+con+los+pies+en+la+tierra+%F0%9F%A4%96;Ciberseguridad%2C+automatizaci%C3%B3n+y+mucha+curiosidad+%F0%9F%94%90;787+repositorios+organizados+por+temas+%F0%9F%93%9A" alt="Texto animado" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=00C853&center=true&vCenter=true&width=820&lines=ATDT+...+%C2%A1CONECTADO!+%F0%9F%93%9E;De+las+BBS+a+la+inteligencia+artificial+%F0%9F%A4%96;No+me+conformo+con+que+funcione%3A+quiero+saber+por+qu%C3%A9+%F0%9F%94%8D;Software+libre+es+sembrar+libertad+%F0%9F%8C%B1" alt="Texto animado" /></a>
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
@@ -12,6 +12,72 @@
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
 
 </div>
+
+---
+
+## 🌲 ¿Qué es el Norte Verde?
+
+En el argot de las **BBS**, el **Norte Verde** era el norte de España, concretamente el **País Vasco**. De allí vengo y desde allí sigo conectado, varias décadas después.
+
+Mi historia con los ordenadores empezó con un **8086**. Sin ayuda de nadie le configuré un módem y empecé mis pinitos en las comunicaciones conectándome a BBS como **Ciberlínea**, **Kender** y **F1**. Allí aprendí, pantalla a pantalla, lo que después sería internet.
+
+Cuando internet nació en España, allí estaba yo: **ARPANET**, **FidoNet**, **Gopher** y un largo etcétera de palabras que al principio no entendía… y que poco a poco empecé a entender. Estuve vinculado al **hack hispano de los años 80 y 90** y tuve la suerte de aprender ciberseguridad de los mejores de entonces.
+
+```text
+╔══════════════════════════════════════════════════════════════╗
+║  TEUTADES BBS · NORTE VERDE                                  ║
+║  8086 + módem → Ciberlínea · Kender · F1                     ║
+║  FidoNet → Gopher → Internet → IA local                      ║
+║  Estado: SIGO APRENDIENDO                                    ║
+╚══════════════════════════════════════════════════════════════╝
+```
+
+## 🛤️ El camino, de un vistazo
+
+```mermaid
+timeline
+    title Del módem a la inteligencia artificial
+    Años 80-90 : 8086 y módem configurado a mano
+               : BBS Ciberlínea, Kender y F1
+               : Hack hispano y ciberseguridad
+    Llegada de internet : ARPANET, FidoNet y Gopher
+                        : Aprender palabras nuevas hasta entenderlas
+    Hoy : Docente en centros adheridos a Lanbide
+        : Ciberseguridad, redes, microsistemas e IA
+        : Software libre y aprendizaje continuo
+```
+
+## 🎓 Hoy enseño lo que aprendí trasteando
+
+Dedico mis conocimientos a enseñar en **centros adheridos a Lanbide**, en cursos técnicos donde la práctica manda:
+
+| Área | Cursos |
+|:--|:--|
+| 🖥️ **Microsistemas** | Certificados profesionales CP 1 y 2 |
+| 🛡️ **Ciberseguridad** | Certificados profesionales CP 1, 2 y 3 |
+| 🛜 **Redes departamentales** | Certificados profesionales CP 1, 2 y 3 |
+| 🤖 **Inteligencia artificial** | IA aplicada al pequeño negocio y al comercio de proximidad |
+
+## 🔍 Mi filosofía
+
+> **No me conformo con que algo funcione: necesito entender por qué funciona.**
+
+Pese a mi edad sigo aprendiendo e intentando entender el porqué de las cosas. Este GitHub es mi taller: cientos de proyectos guardados, clasificados y descritos en español para seguir trasteando, comparar, aprender y enseñar.
+
+<details>
+<summary><b>📟 Para los nostálgicos: así sonaba empezar</b></summary>
+
+<br>
+
+1. Encender el 8086.
+2. Lanzar el programa de comunicaciones.
+3. Marcar el número de la BBS.
+4. Escuchar el módem negociar… y esperar el `CONNECT`.
+5. Leer, preguntar, descargar, probar y volver al día siguiente.
+
+Sin buscadores, sin tutoriales en vídeo y sin IA: comunidad, paciencia y curiosidad.
+
+</details>
 
 ---
 
@@ -991,7 +1057,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 
 <div align="center">
 
-🌱 **Software libre, curiosidad y aprendizaje continuo desde El Norte Verde.** 🌲
+🌱 **Desde el Norte Verde: software libre, curiosidad y aprendizaje continuo. Del 8086 a la IA, sin dejar de preguntar por qué.** 🌲
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c4dff,50:00b0ff,100:00c853&height=110&section=footer&animation=fadeIn" alt="Pie de página" />
 
