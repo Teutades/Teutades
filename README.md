@@ -6,7 +6,7 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-787-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-791-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-144-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-199-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
@@ -94,7 +94,7 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 
 | Tema | Tema | Tema |
 |:--|:--|:--|
-| [🛡️ **Ciberseguridad**<br><sub>199 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>144 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>72 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
+| [🛡️ **Ciberseguridad**<br><sub>199 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>144 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
 | [🧰 **Utilidades**<br><sub>67 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>65 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
 | [🌐 **Seguridad web**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security) | [💻 **Desarrollo web**<br><sub>29 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development) | [🎓 **Educación**<br><sub>26 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aeducation) |
 | [📊 **Ciencia de datos**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adata-science) | [🛜 **Redes**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Anetworking) | [⚙️ **DevOps**<br><sub>12 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adevops) |
@@ -485,11 +485,12 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🎯 Pentesting</b> — 72 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Apentesting">ver en GitHub</a></summary>
+<summary><b>🎯 Pentesting</b> — 74 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Apentesting">ver en GitHub</a></summary>
 
 - [AcuAutomate](https://github.com/Teutades/AcuAutomate) — Herramienta CLI no oficial de Acunetix para pentesting automatizado y caza de fallos en alcances grandes.
 - [Airattackit](https://github.com/Teutades/Airattackit) — Marco automatizado de ataques a redes inalámbricas.
 - [arsenal](https://github.com/Teutades/arsenal) — Inventario y lanzador rápido de programas de hacking.
+- [ARTEX](https://github.com/Teutades/ARTEX) — Sistema autónomo de pentesting con IA, autoalojado e independiente del modelo, con hallazgos respaldados por evidencias; continuación comunitaria de Autumn-27/ARTEX (AGPL-3.0).
 - [Auto-Reverse-Shell-Generator](https://github.com/Teutades/Auto-Reverse-Shell-Generator) — Generador automático de shells inversas.
 - [AutoHackingUsb](https://github.com/Teutades/AutoHackingUsb) — Memoria USB de hacking automático que obtiene contraseñas e instala un keylogger.
 - [AutoPWN-Suite](https://github.com/Teutades/AutoPWN-Suite) — Proyecto para escanear vulnerabilidades y explotar sistemas de forma automática.
@@ -514,6 +515,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [fsociety](https://github.com/Teutades/fsociety) — Paquete de herramientas de hacking y marco de pruebas de penetración.
 - [GH05T-INSTA](https://github.com/Teutades/GH05T-INSTA) — Herramienta de fuerza bruta para Instagram.
 - [GOAD](https://github.com/Teutades/GOAD) — Laboratorio vulnerable de Active Directory para practicar ataques.
+- [hackerai](https://github.com/Teutades/hackerai) — Encuentra y corrige vulnerabilidades conversando con una IA.
 - [Hacking-Tools](https://github.com/Teutades/Hacking-Tools) — Colección de herramientas de hacking ético y malware para pentesting e investigación en varios lenguajes.
 - [Hacking-webs](https://github.com/Teutades/Hacking-webs) — Lista seleccionada de herramientas de pentesting y hacking ético, organizadas por categoría.
 - [icmp_reverse_shell](https://github.com/Teutades/icmp_reverse_shell) — Shell inversa a través de ICMP.
