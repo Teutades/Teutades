@@ -6,8 +6,8 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-792-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
-<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-145-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-797-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-150-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-199-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
 
@@ -94,7 +94,7 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 
 | Tema | Tema | Tema |
 |:--|:--|:--|
-| [🛡️ **Ciberseguridad**<br><sub>199 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>145 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
+| [🛡️ **Ciberseguridad**<br><sub>199 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>150 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
 | [🧰 **Utilidades**<br><sub>67 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>65 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
 | [🌐 **Seguridad web**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security) | [💻 **Desarrollo web**<br><sub>29 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development) | [🎓 **Educación**<br><sub>26 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aeducation) |
 | [📊 **Ciencia de datos**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adata-science) | [🛜 **Redes**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Anetworking) | [⚙️ **DevOps**<br><sub>12 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adevops) |
@@ -335,7 +335,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🤖 Inteligencia artificial</b> — 145 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
+<summary><b>🤖 Inteligencia artificial</b> — 150 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
 
 - [500-AI-Agents-Projects](https://github.com/Teutades/500-AI-Agents-Projects) — Colección de 500 casos de uso de agentes de IA en salud, finanzas, educación y comercio, con proyectos abiertos.
 - [abacusai-bot](https://github.com/Teutades/abacusai-bot) — Agentes personales gratuitos y de código abierto para aplicaciones de mensajería, herramientas y servicios.
@@ -346,6 +346,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [ai-site-cloner](https://github.com/Teutades/ai-site-cloner) — Clona webs en apps Next.js con IA, extracción con Playwright y control de calidad visual.
 - [anatomy-skill](https://github.com/Teutades/anatomy-skill) — Skill de agente para crear ilustraciones isométricas interactivas de máquinas y sistemas en SVG, con efectos WebGL y 3D.
 - [AnimatedDrawings](https://github.com/Teutades/AnimatedDrawings) — Código del método para animar dibujos infantiles de la figura humana.
+- [archify](https://github.com/Teutades/archify) — Convierte cualquier idea, plan o base de código en un diagrama interactivo o una respuesta de una página: 10 tipos de diagramas, diagnóstico de arquitectura, vídeo de la historia y recorridos de PR. Skill de agente para Claude Code, Codex, Cursor y más.
 - [audiocraft](https://github.com/Teutades/audiocraft) — Biblioteca de procesamiento y generación de audio con aprendizaje profundo, con EnCodec y MusicGen.
 - [av_hubert](https://github.com/Teutades/av_hubert) — Marco de aprendizaje autosupervisado para reconocimiento de voz audiovisual.
 - [awesome-agent-skills](https://github.com/Teutades/awesome-agent-skills) — Colección de más de 1000 habilidades para agentes, compatibles con Claude Code, Codex, Gemini CLI y Cursor.
@@ -396,6 +397,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [habitat-sim](https://github.com/Teutades/habitat-sim) — Simulador 3D flexible y de alto rendimiento para investigación en IA encarnada.
 - [Hanabi_SPARTA](https://github.com/Teutades/Hanabi_SPARTA) — Código del agente de IA de búsqueda para Hanabi, con servidor web para jugar contra él.
 - [HexSecGPT](https://github.com/Teutades/HexSecGPT) — Conversaciones impulsadas por IA y procesamiento del lenguaje natural.
+- [hive](https://github.com/Teutades/hive) — Mente colmena nativa en el navegador para agentes de programación CLI: Claude Code, Codex, Gemini y OpenCode colaboran como procesos PTY reales mediante un protocolo de equipo.
 - [home-robot](https://github.com/Teutades/home-robot) — Herramientas de investigación en manipulación móvil para robótica doméstica.
 - [ImageBind](https://github.com/Teutades/ImageBind) — ImageBind: un único espacio de embeddings para unir todas las modalidades.
 - [InterWild](https://github.com/Teutades/InterWild) — Implementación en PyTorch de recuperación 3D de manos en interacción, CVPR 2023.
@@ -411,6 +413,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [LocalCodeCli](https://github.com/Teutades/LocalCodeCli) — Proxy local para Claude Code y Codex con modelos NIM, Gemini, DeepSeek y Ollama.
 - [locally-uncensored](https://github.com/Teutades/locally-uncensored) — Estudio de IA local todo en uno para escritorio: chat, generación de imagen y vídeo y un agente de programación en una app gratuita y de código abierto para Windows y Linux, sin Docker, sin terminal y sin nube.
 - [localrf](https://github.com/Teutades/localrf) — Algoritmo para reconstruir el campo de radiancia de una escena amplia desde un vídeo casual.
+- [mco](https://github.com/Teutades/mco) — Orquestación CLI-first de agentes de programación con IA: ejecuta agentes y modelos seleccionados en paralelo, compara respuestas en bruto y coordina flujos de revisión o implementación.
 - [metaseq](https://github.com/Teutades/metaseq) — Repositorio para trabajo externo a gran escala.
 - [minihack](https://github.com/Teutades/minihack) — Entorno sandbox para investigación en aprendizaje por refuerzo abierto.
 - [mmf](https://github.com/Teutades/mmf) — Marco modular de investigación multimodal de visión y lenguaje de FAIR.
@@ -423,6 +426,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [NORD](https://github.com/Teutades/NORD) — Código y modelo preentrenado de NORD para estimar profundidad relativa desde audio binaural.
 - [notebooklm-mcp](https://github.com/Teutades/notebooklm-mcp) — Servidor MCP de NotebookLM para que agentes de IA investiguen con respuestas citadas.
 - [notebooklm-skill](https://github.com/Teutades/notebooklm-skill) — Skill para que Claude Code consulte cuadernos de Google NotebookLM y responda con citas de las fuentes.
+- [oasis](https://github.com/Teutades/oasis) — Plataforma y entorno de ejecución de agentes de código abierto e independiente del modelo, para software, investigación, análisis, escritura, automatización y uso del ordenador.
 - [ODS](https://github.com/Teutades/ODS) — IA local en tu propio hardware: modelos, chat, agentes y flujos para Linux, macOS y Windows.
 - [odysseus](https://github.com/Teutades/odysseus) — Espacio de trabajo de IA autohospedado.
 - [OGhidra](https://github.com/Teutades/OGhidra) — Conecta LLM mediante Ollama con Ghidra para analizar binarios con IA en lenguaje natural.
@@ -460,6 +464,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [skills](https://github.com/Teutades/skills) — Repositorio público de habilidades para agentes.
 - [SlowFast](https://github.com/Teutades/SlowFast) — PySlowFast: base de código de FAIR para comprensión de vídeo y modelos de última generación.
 - [SparseConvNet](https://github.com/Teutades/SparseConvNet) — Redes convolucionales dispersas subvariedad.
+- [squad](https://github.com/Teutades/squad) — Herramienta de colaboración en terminal entre varios agentes de IA.
 - [ste80-humanizer](https://github.com/Teutades/ste80-humanizer) — Habilidad de agente que elimina marcas de IA y reescribe hacia inglés técnico simplificado.
 - [stopes](https://github.com/Teutades/stopes) — Biblioteca para preparar datos de investigación en traducción automática del equipo FAIR NLLB.
 - [Strata](https://github.com/Teutades/Strata) — Modelos Qwen en hardware de consumo con instalación en un clic para Windows y Linux.
