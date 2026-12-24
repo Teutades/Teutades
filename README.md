@@ -6,8 +6,8 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-797-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
-<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-150-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-823-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-151-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-199-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
 
@@ -94,10 +94,11 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 
 | Tema | Tema | Tema |
 |:--|:--|:--|
-| [🛡️ **Ciberseguridad**<br><sub>199 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>150 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
+| [🛡️ **Ciberseguridad**<br><sub>199 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>151 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
 | [🧰 **Utilidades**<br><sub>67 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>65 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
 | [🌐 **Seguridad web**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security) | [💻 **Desarrollo web**<br><sub>29 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development) | [🎓 **Educación**<br><sub>26 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aeducation) |
 | [📊 **Ciencia de datos**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adata-science) | [🛜 **Redes**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Anetworking) | [⚙️ **DevOps**<br><sub>12 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adevops) |
+| [📟 **ESP32**<br><sub>23 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aesp32) | | |
 | [🤖 **Automatización**<br><sub>10 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aautomation) | [🐧 **Linux**<br><sub>9 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Alinux) | [🪟 **Windows**<br><sub>6 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Awindows) |
 | [📡 **Seguridad inalámbrica**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Awireless-security) | [🧩 **Ingeniería inversa**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Areverse-engineering) | [📱 **Desarrollo móvil**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Amobile-development) |
 | [🔌 **Hardware**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ahardware-hacking) | [🏁 **Benchmarks**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Abenchmarking) | [💶 **Finanzas**<br><sub>1 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Afinance) |
@@ -335,7 +336,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🤖 Inteligencia artificial</b> — 150 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
+<summary><b>🤖 Inteligencia artificial</b> — 151 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
 
 - [500-AI-Agents-Projects](https://github.com/Teutades/500-AI-Agents-Projects) — Colección de 500 casos de uso de agentes de IA en salud, finanzas, educación y comercio, con proyectos abiertos.
 - [abacusai-bot](https://github.com/Teutades/abacusai-bot) — Agentes personales gratuitos y de código abierto para aplicaciones de mensajería, herramientas y servicios.
@@ -389,6 +390,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [FLSim](https://github.com/Teutades/FLSim) — Simulador de aprendizaje federado flexible y autónomo, con API sencilla para visión y texto.
 - [free-claude-code](https://github.com/Teutades/free-claude-code) — Usa Claude Code, Codex y otros agentes gratis desde terminal, IDE, móvil o navegador.
 - [freebuff-](https://github.com/Teutades/freebuff-) — Agente de programación con IA gratuito e ilimitado para escritorio, terminal, navegador y despliegue de aplicaciones.
+- [freefall](https://github.com/Teutades/freefall) — Alternativa de código abierto a OpenAI Skydive: agente de voz y pantalla para macOS que funciona con cualquier modelo; hablas y hace clic.
 - [FreeVideo](https://github.com/Teutades/FreeVideo) — Generación de vídeo local con MiniMax H3, adaptable al hardware y con requisitos modestos.
 - [GodMode](https://github.com/Teutades/GodMode) — Navegador de chat con IA con acceso web completo a ChatGPT, Claude, Bard, Bing y Llama 2.
 - [graphify](https://github.com/Teutades/graphify) — Convierte código, docs y esquemas en un grafo de conocimiento consultable para agentes de IA.
@@ -954,6 +956,35 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [ProxTools](https://github.com/Teutades/ProxTools) — Scripts para una VM Ubuntu que gestionan Proxmox, con balanceo de CPU en clúster.
 - [PVE-VDIClient](https://github.com/Teutades/PVE-VDIClient) — Cliente VDI basado en Proxmox.
 - [StatsCollector](https://github.com/Teutades/StatsCollector) — Aplicación en Go para monitorizar grupos de ordenadores: métricas y estado de actividad.
+
+</details>
+
+<details>
+<summary><b>📟 ESP32</b> — 23 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aesp32">ver en GitHub</a></summary>
+
+- [esp-idf](https://github.com/Teutades/esp-idf) — Fork de espressif/esp-idf. Framework oficial de desarrollo de Espressif para ESP32, ESP32-S, ESP32-C y ESP32-H: SDK, drivers, WiFi/Bluetooth y herramientas de compilación.
+- [arduino-esp32](https://github.com/Teutades/arduino-esp32) — Fork de espressif/arduino-esp32. Core oficial de Arduino para ESP32: programar el ESP32 con el entorno y las librerías de Arduino.
+- [esphome](https://github.com/Teutades/esphome) — Fork de esphome/esphome. ESPHome: firmware para ESP32 y ESP8266 configurado con YAML e integración con Home Assistant para domótica.
+- [Tasmota](https://github.com/Teutades/Tasmota) — Fork de arendst/Tasmota. Firmware alternativo para dispositivos ESP8266 y ESP32: control local, MQTT y domótica sin nube.
+- [WLED](https://github.com/Teutades/WLED) — Fork de wled/WLED. Firmware para controlar tiras LED direccionables con ESP32 y ESP8266: efectos, segmentos e integración domótica.
+- [ESP32Marauder](https://github.com/Teutades/ESP32Marauder) — Fork de justcallmekoko/ESP32Marauder. Suite de herramientas WiFi y Bluetooth para ESP32 orientada a auditoría y defensa en laboratorio.
+- [platformio-core](https://github.com/Teutades/platformio-core) — Fork de platformio/platformio-core. PlatformIO: entorno profesional multiplataforma para programar ESP32 y otros microcontroladores.
+- [lvgl](https://github.com/Teutades/lvgl) — Fork de lvgl/lvgl. Librería gráfica embebida para crear interfaces táctiles en ESP32 y otros microcontroladores.
+- [FastLED](https://github.com/Teutades/FastLED) — Fork de FastLED/FastLED. Librería Arduino para controlar tiras y matrices LED direccionables, muy usada con ESP32.
+- [ArduinoJson](https://github.com/Teutades/ArduinoJson) — Fork de bblanchon/ArduinoJson. Librería JSON eficiente para Arduino y sistemas embebidos como ESP32.
+- [TFT_eSPI](https://github.com/Teutades/TFT_eSPI) — Fork de Bodmer/TFT_eSPI. Librería Arduino optimizada para pantallas TFT por SPI en ESP32 y otros microcontroladores.
+- [esp32_nat_router](https://github.com/Teutades/esp32_nat_router) — Fork de martin-ger/esp32_nat_router. Router NAT y cortafuegos con ESP32: punto de acceso WiFi con enrutado y filtrado.
+- [ESP32-BlueJammer](https://github.com/Teutades/ESP32-BlueJammer) — Fork de EmenstaNougat/ESP32-BlueJammer. Inhibidor Bluetooth, BLE, WiFi y RC en 2,4 GHz con ESP32 y módulos nRF24 para pruebas de seguridad controladas. Uso solo en laboratorio o entorno controlado y autorizado.
+- [firmware](https://github.com/Teutades/firmware) — Fork de BruceDevices/firmware. Firmware Bruce para ESP32: herramienta portátil de auditoría inalámbrica e infrarrojos para dispositivos tipo M5Stack. Uso solo en laboratorio o entorno controlado y autorizado.
+- [RF-Clown](https://github.com/Teutades/RF-Clown) — Fork de cifertech/RF-Clown. Inhibidor BLE y Bluetooth con ESP32 y nRF24L01 para investigación de radiofrecuencia. Uso solo en laboratorio o entorno controlado y autorizado.
+- [nRFBox](https://github.com/Teutades/nRFBox) — Fork de cifertech/nRFBox. Caja de herramientas ESP32/ESP32-C5 para escanear, interferir, suplantar y analizar redes WiFi, BLE e inalámbricas. Uso solo en laboratorio o entorno controlado y autorizado.
+- [ESP32-DIV](https://github.com/Teutades/ESP32-DIV) — Fork de cifertech/ESP32-DIV. Kit inalámbrico ofensivo y defensivo multipropósito basado en ESP32 para auditoría WiFi y Bluetooth. Uso solo en laboratorio o entorno controlado y autorizado.
+- [Bluetooth-jammer-esp32](https://github.com/Teutades/Bluetooth-jammer-esp32) — Fork de smoochiee/Bluetooth-jammer-esp32. Inhibidor Bluetooth con ESP32 y módulos nRF24L01. Uso solo en laboratorio o entorno controlado y autorizado.
+- [nRF24_jammer](https://github.com/Teutades/nRF24_jammer) — Fork de W0rthlessS0ul/nRF24_jammer. Inhibidor con ESP32 y módulos nRF24 contra Bluetooth, BLE, drones, WiFi y Zigbee, con interfaz web. Uso solo en laboratorio o entorno controlado y autorizado.
+- [Noisy-boy-esp32-Bluetooth-jammer](https://github.com/Teutades/Noisy-boy-esp32-Bluetooth-jammer) — Fork de smoochiee/Noisy-boy-esp32-Bluetooth-jammer. Inhibidor Bluetooth con ESP32 controlado desde servidor web. Uso solo en laboratorio o entorno controlado y autorizado.
+- [project-starbeam](https://github.com/Teutades/project-starbeam) — Fork de dkyazzentwatwa/project-starbeam. Inhibidor ESP32 con cinco radios para investigación inalámbrica. Uso solo en laboratorio o entorno controlado y autorizado.
+- [BlueJammer-V2](https://github.com/Teutades/BlueJammer-V2) — Fork de EmenstaNougat/BlueJammer-V2. Plataforma de investigación RF de dos placas: motor ESP32 con hasta cuatro nRF24L01 y controlador web BW16 de 5 GHz, pantalla OLED e interfaz web. Uso solo en laboratorio o entorno controlado y autorizado.
+- [ESP32-Deauther](https://github.com/Teutades/ESP32-Deauther) — Fork de tesa-klebeband/ESP32-Deauther. Proyecto ESP32 para desautenticar estaciones de redes WiFi en pruebas controladas. Uso solo en laboratorio o entorno controlado y autorizado.
 
 </details>
 
