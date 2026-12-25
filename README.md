@@ -87,7 +87,7 @@ Sin buscadores, sin tutoriales en vídeo y sin IA: comunidad, paciencia y curios
 |:--|:--|
 | [📚 **Cursos-IA**](https://github.com/Teutades/Cursos-IA) | Repositorio con mis cursos y manuales de IA, su documentación y scripts: IA para el comercio de proximidad (400 h), IA para comercio y PYME (400 h, 70 % práctico) y arquitectura local de IA en Debian 13 con SuiteCRM, n8n y Ollama. 🔒 Privado: contiene material del profesor con respuestas. |
 | [🎓 **Cursos-IA-alumnado**](https://github.com/Teutades/Cursos-IA-alumnado) | Material público del alumnado, visible sin iniciar sesión: libros del alumno, presentaciones, ejercicios prácticos, exámenes y scripts de arquitectura local. Sin respuestas. |
-| [🎨 **Guías en castellano**](docs/terminos-diseno-ui.md) | Notas propias enlazadas desde el índice: [buscar y priorizar exploits](docs/buscar-exploits-cve.md), [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) y [cinco términos de diseño UI](docs/terminos-diseno-ui.md) y [AI Templates para Claude Code](docs/claude-code-templates.md) y [geolocalizar fotos con OSINT](docs/osint-geolocalizacion-fotos.md). |
+| [🎨 **Guías en castellano**](docs/terminos-diseno-ui.md) | Notas propias enlazadas desde el índice: [buscar y priorizar exploits](docs/buscar-exploits-cve.md), [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) y [cinco términos de diseño UI](docs/terminos-diseno-ui.md) y [AI Templates para Claude Code](docs/claude-code-templates.md) y [geolocalizar fotos con OSINT](docs/osint-geolocalizacion-fotos.md) y [Shannon, pentester con IA](docs/shannon-pentester-ia.md). |
 
 ## 🎲 ¿Por dónde quieres empezar?
 
@@ -561,7 +561,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [scopein](https://github.com/Teutades/scopein) — Herramienta para gestionar el alcance (scope) de las pruebas.
 - [SecScanC2](https://github.com/Teutades/SecScanC2) — Gestiona activos para crear una red P2P de escaneo de seguridad y C2.
 - [shadecreed](https://github.com/Teutades/shadecreed) — Kit CLI de pentesting para evaluar aplicaciones web.
-- [shannon](https://github.com/Teutades/shannon) — Pentester con IA para aplicaciones web y API que analiza código y ejecuta exploits reales.
+- [shannon](https://github.com/Teutades/shannon) — Pentester con IA para aplicaciones web y API que analiza código y ejecuta exploits reales. [Guía en castellano](docs/shannon-pentester-ia.md).
 - [shotdroid](https://github.com/Teutades/shotdroid) — Herramienta de pentesting para Android con acceso a archivos, keylogger, shell inversa y captura de cámara.
 - [Sn1per](https://github.com/Teutades/Sn1per) — Plataforma automatizada de pentesting y gestión de superficie de ataque: reconocimiento e informes.
 - [The_Script](https://github.com/Teutades/The_Script) — Herramienta en desarrollo para facilitar el pentesting ético.
