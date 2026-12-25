@@ -6,7 +6,7 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-834-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-836-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-154-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-202-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
@@ -87,7 +87,7 @@ Sin buscadores, sin tutoriales en vídeo y sin IA: comunidad, paciencia y curios
 |:--|:--|
 | [📚 **Cursos-IA**](https://github.com/Teutades/Cursos-IA) | Repositorio con mis cursos y manuales de IA, su documentación y scripts: IA para el comercio de proximidad (400 h), IA para comercio y PYME (400 h, 70 % práctico) y arquitectura local de IA en Debian 13 con SuiteCRM, n8n y Ollama. 🔒 Privado: contiene material del profesor con respuestas. |
 | [🎓 **Cursos-IA-alumnado**](https://github.com/Teutades/Cursos-IA-alumnado) | Material público del alumnado, visible sin iniciar sesión: libros del alumno, presentaciones, ejercicios prácticos, exámenes y scripts de arquitectura local. Sin respuestas. |
-| [🎨 **Guías en castellano**](docs/terminos-diseno-ui.md) | Notas propias enlazadas desde el índice: [buscar y priorizar exploits](docs/buscar-exploits-cve.md), [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) y [cinco términos de diseño UI](docs/terminos-diseno-ui.md) y [AI Templates para Claude Code](docs/claude-code-templates.md). |
+| [🎨 **Guías en castellano**](docs/terminos-diseno-ui.md) | Notas propias enlazadas desde el índice: [buscar y priorizar exploits](docs/buscar-exploits-cve.md), [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) y [cinco términos de diseño UI](docs/terminos-diseno-ui.md) y [AI Templates para Claude Code](docs/claude-code-templates.md) y [geolocalizar fotos con OSINT](docs/osint-geolocalizacion-fotos.md). |
 
 ## 🎲 ¿Por dónde quieres empezar?
 
@@ -96,7 +96,7 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 | Tema | Tema | Tema |
 |:--|:--|:--|
 | [🛡️ **Ciberseguridad**<br><sub>202 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>154 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
-| [🧰 **Utilidades**<br><sub>67 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>65 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
+| [🧰 **Utilidades**<br><sub>67 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>65 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>47 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
 | [🌐 **Seguridad web**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security) | [💻 **Desarrollo web**<br><sub>29 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development) | [🎓 **Educación**<br><sub>26 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aeducation) |
 | [📊 **Ciencia de datos**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adata-science) | [🛜 **Redes**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Anetworking) | [⚙️ **DevOps**<br><sub>12 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adevops) |
 | [📟 **ESP32**<br><sub>23 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aesp32) | | |
@@ -724,7 +724,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🔎 OSINT</b> — 45 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aosint">ver en GitHub</a></summary>
+<summary><b>🔎 OSINT</b> — 47 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aosint">ver en GitHub</a></summary>
 
 - [Aline](https://github.com/Teutades/Aline) — Automatizador de dorks para búsquedas avanzadas.
 - [anonymous_identity](https://github.com/Teutades/anonymous_identity) — Extrae de forma anónima identidades generadas desde un generador de nombres falsos.
@@ -753,6 +753,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [Metafind](https://github.com/Teutades/Metafind) — Herramienta para extraer metadatos de un dominio.
 - [Mr.Holmes](https://github.com/Teutades/Mr.Holmes) — Fork de Lucksi/Mr.Holmes. Herramienta OSINT completa.
 - [NetSoc_OSINT](https://github.com/Teutades/NetSoc_OSINT) — Extrae información de cuentas en redes sociales sin usar cuenta propia ni API.
+- [osm-search](https://github.com/Teutades/osm-search) — Buscador de Bellingcat sobre OpenStreetMap: lugares donde dos elementos están cerca, para geolocalizar fotos. [Guía OSINT](docs/osint-geolocalizacion-fotos.md).
 - [Osintgram](https://github.com/Teutades/Osintgram) — Herramienta CLI OSINT que automatiza la recolección de datos públicos de perfiles de Instagram.
 - [Phunter](https://github.com/Teutades/Phunter) — Herramienta OSINT para obtener información a partir de un número de teléfono.
 - [poastal](https://github.com/Teutades/poastal) — Herramienta OSINT de correo electrónico.
@@ -764,6 +765,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [Social-Media-OSINT-Tools-Collection](https://github.com/Teutades/Social-Media-OSINT-Tools-Collection) — Colección de herramientas OSINT útiles para redes sociales (SOCINT).
 - [spiderfoot](https://github.com/Teutades/spiderfoot) — Herramienta de automatización OSINT para inteligencia de amenazas y mapa de superficie de ataque.
 - [subfinder](https://github.com/Teutades/subfinder) — Herramienta rápida de enumeración pasiva de subdominios.
+- [suncalc](https://github.com/Teutades/suncalc) — Posición del sol y la luna en JavaScript; base de SunCalc para datar fotos por las sombras. [Guía OSINT](docs/osint-geolocalizacion-fotos.md).
 - [Telerecon](https://github.com/Teutades/Telerecon) — Marco de reconocimiento para investigar Telegram.
 - [uncover](https://github.com/Teutades/uncover) — Descubre rápidamente hosts expuestos en internet usando varios motores de búsqueda.
 - [waybackurls](https://github.com/Teutades/waybackurls) — Obtiene todas las URL que la Wayback Machine conoce de un dominio.
