@@ -87,7 +87,7 @@ Sin buscadores, sin tutoriales en vídeo y sin IA: comunidad, paciencia y curios
 |:--|:--|
 | [📚 **Cursos-IA**](https://github.com/Teutades/Cursos-IA) | Repositorio con mis cursos y manuales de IA, su documentación y scripts: IA para el comercio de proximidad (400 h), IA para comercio y PYME (400 h, 70 % práctico) y arquitectura local de IA en Debian 13 con SuiteCRM, n8n y Ollama. 🔒 Privado: contiene material del profesor con respuestas. |
 | [🎓 **Cursos-IA-alumnado**](https://github.com/Teutades/Cursos-IA-alumnado) | Material público del alumnado, visible sin iniciar sesión: libros del alumno, presentaciones, ejercicios prácticos, exámenes y scripts de arquitectura local. Sin respuestas. |
-| [🎨 **Guías en castellano**](docs/terminos-diseno-ui.md) | Notas propias enlazadas desde el índice: [buscar y priorizar exploits](docs/buscar-exploits-cve.md), [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) y [cinco términos de diseño UI](docs/terminos-diseno-ui.md) y [AI Templates para Claude Code](docs/claude-code-templates.md) y [geolocalizar fotos con OSINT](docs/osint-geolocalizacion-fotos.md) y [Shannon, pentester con IA](docs/shannon-pentester-ia.md). |
+| [🎨 **Guías en castellano**](docs/terminos-diseno-ui.md) | Notas propias enlazadas desde el índice: [buscar y priorizar exploits](docs/buscar-exploits-cve.md), [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) y [cinco términos de diseño UI](docs/terminos-diseno-ui.md) y [AI Templates para Claude Code](docs/claude-code-templates.md) y [geolocalizar fotos con OSINT](docs/osint-geolocalizacion-fotos.md) y [Shannon, pentester con IA](docs/shannon-pentester-ia.md) y [cinco herramientas gratis autoalojadas](docs/herramientas-gratis-autoalojadas.md). |
 
 ## 🎲 ¿Por dónde quieres empezar?
 
@@ -96,7 +96,7 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 | Tema | Tema | Tema |
 |:--|:--|:--|
 | [🛡️ **Ciberseguridad**<br><sub>202 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>154 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
-| [🧰 **Utilidades**<br><sub>67 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>65 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>47 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
+| [🧰 **Utilidades**<br><sub>70 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>65 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>47 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
 | [🌐 **Seguridad web**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security) | [💻 **Desarrollo web**<br><sub>29 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development) | [🎓 **Educación**<br><sub>26 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aeducation) |
 | [📊 **Ciencia de datos**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adata-science) | [🛜 **Redes**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Anetworking) | [⚙️ **DevOps**<br><sub>12 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adevops) |
 | [📟 **ESP32**<br><sub>23 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aesp32) | | |
@@ -580,7 +580,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🧰 Utilidades</b> — 67 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Autilities">ver en GitHub</a></summary>
+<summary><b>🧰 Utilidades</b> — 70 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Autilities">ver en GitHub</a></summary>
 
 - [ADB-Toolkit](https://github.com/Teutades/ADB-Toolkit) — Kit de herramientas en shell para trabajar con ADB en dispositivos Android.
 - [anew](https://github.com/Teutades/anew) — Añade líneas nuevas a archivos omitiendo duplicados.
@@ -617,6 +617,8 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [guava](https://github.com/Teutades/guava) — Bibliotecas centrales de Google para Java.
 - [hacks](https://github.com/Teutades/hacks) — Colección de trucos y scripts puntuales.
 - [highway](https://github.com/Teutades/highway) — SIMD portable y de longitud variable con despacho en tiempo de ejecución.
+- [immich](https://github.com/Teutades/immich) — Tu propio Google Fotos autoalojado: copia y organiza fotos y vídeos en casa. [Guía](docs/herramientas-gratis-autoalojadas.md).
+- [jellyfin](https://github.com/Teutades/jellyfin) — Servidor multimedia autoalojado para películas, series y música en tele y móvil. [Guía](docs/herramientas-gratis-autoalojadas.md).
 - [hydra](https://github.com/Teutades/hydra) — Marco para configurar aplicaciones complejas de forma elegante.
 - [jargon](https://github.com/Teutades/jargon) — Proyecto de RedSiege; descripción original no disponible.
 - [jni-bind](https://github.com/Teutades/jni-bind) — Azúcar sintáctico avanzado para escribir código JNI eficiente y correcto en C++.
@@ -637,6 +639,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [Screenshooter](https://github.com/Teutades/Screenshooter) — Programa en C# para capturar la pantalla completa o grabar el escritorio del usuario.
 - [Scripts](https://github.com/Teutades/Scripts) — Trabajos de programación y scripting que no son proyectos independientes, pero pueden ser útiles.
 - [sheep](https://github.com/Teutades/sheep) — Proyecto Sheep de tomnomnom: «no sé dibujar».
+- [syncthing](https://github.com/Teutades/syncthing) — Sincroniza carpetas entre móvil y ordenador sin nube, de forma continua y cifrada. [Guía](docs/herramientas-gratis-autoalojadas.md).
 - [sherlock](https://github.com/Teutades/sherlock) — Proyecto en Python denominado Sherlock, sin descripción pública disponible.
 - [soc2](https://github.com/Teutades/soc2) — Proyecto en TypeScript; descripción original no disponible.
 - [Surtur](https://github.com/Teutades/Surtur) — Proyecto sin descripción original disponible.
