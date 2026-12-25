@@ -6,8 +6,8 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-833-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
-<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-153-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-834-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-154-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-202-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
 
@@ -87,7 +87,7 @@ Sin buscadores, sin tutoriales en vídeo y sin IA: comunidad, paciencia y curios
 |:--|:--|
 | [📚 **Cursos-IA**](https://github.com/Teutades/Cursos-IA) | Repositorio con mis cursos y manuales de IA, su documentación y scripts: IA para el comercio de proximidad (400 h), IA para comercio y PYME (400 h, 70 % práctico) y arquitectura local de IA en Debian 13 con SuiteCRM, n8n y Ollama. 🔒 Privado: contiene material del profesor con respuestas. |
 | [🎓 **Cursos-IA-alumnado**](https://github.com/Teutades/Cursos-IA-alumnado) | Material público del alumnado, visible sin iniciar sesión: libros del alumno, presentaciones, ejercicios prácticos, exámenes y scripts de arquitectura local. Sin respuestas. |
-| [🎨 **Guías en castellano**](docs/terminos-diseno-ui.md) | Notas propias enlazadas desde el índice: [buscar y priorizar exploits](docs/buscar-exploits-cve.md), [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) y [cinco términos de diseño UI](docs/terminos-diseno-ui.md). |
+| [🎨 **Guías en castellano**](docs/terminos-diseno-ui.md) | Notas propias enlazadas desde el índice: [buscar y priorizar exploits](docs/buscar-exploits-cve.md), [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) y [cinco términos de diseño UI](docs/terminos-diseno-ui.md) y [AI Templates para Claude Code](docs/claude-code-templates.md). |
 
 ## 🎲 ¿Por dónde quieres empezar?
 
@@ -95,7 +95,7 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 
 | Tema | Tema | Tema |
 |:--|:--|:--|
-| [🛡️ **Ciberseguridad**<br><sub>202 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>153 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
+| [🛡️ **Ciberseguridad**<br><sub>202 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>154 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
 | [🧰 **Utilidades**<br><sub>67 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>65 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
 | [🌐 **Seguridad web**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security) | [💻 **Desarrollo web**<br><sub>29 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development) | [🎓 **Educación**<br><sub>26 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aeducation) |
 | [📊 **Ciencia de datos**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adata-science) | [🛜 **Redes**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Anetworking) | [⚙️ **DevOps**<br><sub>12 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adevops) |
@@ -340,7 +340,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🤖 Inteligencia artificial</b> — 153 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
+<summary><b>🤖 Inteligencia artificial</b> — 154 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
 
 - [500-AI-Agents-Projects](https://github.com/Teutades/500-AI-Agents-Projects) — Colección de 500 casos de uso de agentes de IA en salud, finanzas, educación y comercio, con proyectos abiertos.
 - [abacusai-bot](https://github.com/Teutades/abacusai-bot) — Agentes personales gratuitos y de código abierto para aplicaciones de mensajería, herramientas y servicios.
@@ -367,6 +367,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [cinecode](https://github.com/Teutades/cinecode) — Películas hechas con código: un agente de IA escribe el guion, genera fotogramas y sonido y entrega un MP4.
 - [CL-LNS](https://github.com/Teutades/CL-LNS) — Código ICML 2023: búsqueda en vecindarios grandes para programación lineal entera con aprendizaje contrastivo.
 - [Claude-Code-Game-Studios](https://github.com/Teutades/Claude-Code-Game-Studios) — Convierte Claude Code en un estudio completo de desarrollo de juegos con agentes de IA y habilidades de flujo de trabajo.
+- [claude-code-templates](https://github.com/Teutades/claude-code-templates) — AI Templates: catálogo y CLI de componentes para Claude Code (skills, subagentes, comandos, hooks y MCP) listos para instalar. [Guía en castellano](docs/claude-code-templates.md).
 - [CLI-Anything](https://github.com/Teutades/CLI-Anything) — Herramientas para hacer cualquier software utilizable por agentes mediante CLI.
 - [Codync](https://github.com/Teutades/Codync) — Alternativa abierta a Grok Bot para hablar con agentes de IA propios desde varios dispositivos, en Rust.
 - [ComfyUI](https://github.com/Teutades/ComfyUI) — Interfaz gráfica, API y backend modular de modelos de difusión con nodos para inferencia local.
