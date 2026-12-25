@@ -6,9 +6,9 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-836-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
-<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-154-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
-<a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-202-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-849-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-157-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
+<a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-206-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
 
 </div>
@@ -95,8 +95,8 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 
 | Tema | Tema | Tema |
 |:--|:--|:--|
-| [🛡️ **Ciberseguridad**<br><sub>202 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>154 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
-| [🧰 **Utilidades**<br><sub>70 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>65 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>47 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
+| [🛡️ **Ciberseguridad**<br><sub>206 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>157 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
+| [🧰 **Utilidades**<br><sub>73 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>65 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>47 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
 | [🌐 **Seguridad web**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security) | [💻 **Desarrollo web**<br><sub>29 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development) | [🎓 **Educación**<br><sub>26 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aeducation) |
 | [📊 **Ciencia de datos**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adata-science) | [🛜 **Redes**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Anetworking) | [⚙️ **DevOps**<br><sub>12 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adevops) |
 | [📟 **ESP32**<br><sub>23 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aesp32) | | |
@@ -132,7 +132,7 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 Despliega el tema que te interese. Cada repositorio lleva su descripción en español y, si es un fork, el enlace conserva su proyecto de origen en la descripción del repositorio.
 
 <details>
-<summary><b>🛡️ Ciberseguridad</b> — 202 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity">ver en GitHub</a></summary>
+<summary><b>🛡️ Ciberseguridad</b> — 206 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity">ver en GitHub</a></summary>
 
 - [1N3](https://github.com/Teutades/1N3) — Perfil de pentester senior, creador de Sn1per, con certificaciones OSCE, OSCP, CISSP y Security+.
 - [4n0n-BugHuntingV1.3](https://github.com/Teutades/4n0n-BugHuntingV1.3) — Fork de EastTimorGhostSecurity/4n0n-BugHuntingV1.3. Herramienta de caza de errores para pruebas de penetración autorizadas.
@@ -206,6 +206,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [Gecko](https://github.com/Teutades/Gecko) — Webshell backdoor en PHP que elude respuestas 403, 404 y 500.
 - [Get_History](https://github.com/Teutades/Get_History) — Obtiene el historial de Google Chrome.
 - [ggshield](https://github.com/Teutades/ggshield) — Detecta y valida más de 500 tipos de secretos codificados; usable como CLI, hook pre-commit o GitHub Action.
+- [gitleaks](https://github.com/Teutades/gitleaks) — Detector de secretos filtrados en repositorios Git para CI/CD y DevSecOps.
 - [grepmarx](https://github.com/Teutades/grepmarx) — Plataforma de análisis estático de código fuente para entusiastas de AppSec.
 - [GTRS](https://github.com/Teutades/GTRS) — Shell inversa a través de Google Translator.
 - [Hack-cctv](https://github.com/Teutades/Hack-cctv) — Herramienta para atacar cámaras CCTV en varios países.
@@ -286,6 +287,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [SEBUA](https://github.com/Teutades/SEBUA) — Ataque de actualización falsa del navegador que requiere interacción del usuario y es muy engañoso.
 - [securify2](https://github.com/Teutades/securify2) — Securify v2.0, sin descripción adicional disponible.
 - [securitytxt](https://github.com/Teutades/securitytxt) — Analizador de security.txt para Go.
+- [semgrep](https://github.com/Teutades/semgrep) — Análisis estático ligero (SAST) para muchos lenguajes, con patrones que parecen código fuente.
 - [ShadowByte-Botnet](https://github.com/Teutades/ShadowByte-Botnet) — Infraestructura completa de botnet con servidor C&C y agentes de malware para Windows.
 - [SharpLAPS](https://github.com/Teutades/SharpLAPS) — Herramienta en C# relacionada con LAPS.
 - [SharpNamedPipePTH](https://github.com/Teutades/SharpNamedPipePTH) — Pass-the-hash a una tubería con nombre para suplantación de token.
@@ -300,6 +302,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [Steal-User-identity-through-USB](https://github.com/Teutades/Steal-User-identity-through-USB) — Malware por USB que envía IP y MAC al correo del atacante.
 - [steal_ps](https://github.com/Teutades/steal_ps) — Roba contraseñas guardadas en Chrome de forma supuestamente indetectable.
 - [StormKitty](https://github.com/Teutades/StormKitty) — Stealer en C# que envía los registros a un bot de Telegram.
+- [strix](https://github.com/Teutades/strix) — Pentesting con IA de código abierto para encontrar y corregir vulnerabilidades en aplicaciones; solo en entornos autorizados.
 - [suForce](https://github.com/Teutades/suForce) — Obtiene la contraseña de un usuario abusando del binario su mediante fuerza bruta.
 - [symbiote](https://github.com/Teutades/symbiote) — Accede a las cámaras frontal y trasera del teléfono objetivo enviando un enlace.
 - [TeamsPhisher](https://github.com/Teutades/TeamsPhisher) — Herramienta en Python relacionada con phishing en Teams, según su nombre.
@@ -307,6 +310,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [Tishna-Automated-Web-Application-Hacker](https://github.com/Teutades/Tishna-Automated-Web-Application-Hacker) — Marco automatizado de pentesting para servidores, capa de aplicación y seguridad web.
 - [tpotce](https://github.com/Teutades/tpotce) — T-Pot, plataforma todo en uno de honeypots.
 - [Tracey-Backdoor](https://github.com/Teutades/Tracey-Backdoor) — Backdoor TCP creado en Python.
+- [trivy](https://github.com/Teutades/trivy) — Escáner de vulnerabilidades, malas configuraciones, secretos y SBOM en contenedores, Kubernetes, repositorios y nube.
 - [TrojanCockroach](https://github.com/Teutades/TrojanCockroach) — Troyano espía sigiloso.
 - [Ultimate-RAT-Collection](https://github.com/Teutades/Ultimate-RAT-Collection) — Colección educativa de más de 500 creadores de troyanos clásicos y modernos.
 - [VenomRat-SourceCode](https://github.com/Teutades/VenomRat-SourceCode) — Código fuente de Venom RAT 6.0.3.
@@ -340,7 +344,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🤖 Inteligencia artificial</b> — 154 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
+<summary><b>🤖 Inteligencia artificial</b> — 157 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
 
 - [500-AI-Agents-Projects](https://github.com/Teutades/500-AI-Agents-Projects) — Colección de 500 casos de uso de agentes de IA en salud, finanzas, educación y comercio, con proyectos abiertos.
 - [abacusai-bot](https://github.com/Teutades/abacusai-bot) — Agentes personales gratuitos y de código abierto para aplicaciones de mensajería, herramientas y servicios.
@@ -348,6 +352,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [Agent-Reach](https://github.com/Teutades/Agent-Reach) — Da a tu agente de IA acceso a internet para leer y buscar en redes y GitHub desde una CLI sin pagar API.
 - [agent-skills](https://github.com/Teutades/agent-skills) — Habilidades de ingeniería de nivel de producción para agentes de programación con IA.
 - [agenticos](https://github.com/Teutades/agenticos) — Plataforma de agentes de IA autoalojada y de código abierto, con chat, RAG, habilidades, navegador, MCP, presupuestos y auditoría.
+- [AgentVerse-OS](https://github.com/Teutades/AgentVerse-OS) — Nube personal en un solo servidor para un desarrollador y sus agentes de IA, con acceso solo por Tailscale. [Guía en castellano](docs/agentverse-os.md).
 - [ai-site-cloner](https://github.com/Teutades/ai-site-cloner) — Clona webs en apps Next.js con IA, extracción con Playwright y control de calidad visual.
 - [anatomy-skill](https://github.com/Teutades/anatomy-skill) — Skill de agente para crear ilustraciones isométricas interactivas de máquinas y sistemas en SVG, con efectos WebGL y 3D.
 - [AnimatedDrawings](https://github.com/Teutades/AnimatedDrawings) — Código del método para animar dibujos infantiles de la figura humana.
@@ -369,6 +374,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [Claude-Code-Game-Studios](https://github.com/Teutades/Claude-Code-Game-Studios) — Convierte Claude Code en un estudio completo de desarrollo de juegos con agentes de IA y habilidades de flujo de trabajo.
 - [claude-code-templates](https://github.com/Teutades/claude-code-templates) — AI Templates: catálogo y CLI de componentes para Claude Code (skills, subagentes, comandos, hooks y MCP) listos para instalar. [Guía en castellano](docs/claude-code-templates.md).
 - [CLI-Anything](https://github.com/Teutades/CLI-Anything) — Herramientas para hacer cualquier software utilizable por agentes mediante CLI.
+- [clover-35b-guia-8gb](https://github.com/Teutades/clover-35b-guia-8gb) — Guía en español para ejecutar Clover 35B-A3B en Windows con 8 GB de VRAM y apoyo de RAM. [Guía en castellano](docs/clover-35b-8gb.md).
 - [Codync](https://github.com/Teutades/Codync) — Alternativa abierta a Grok Bot para hablar con agentes de IA propios desde varios dispositivos, en Rust.
 - [ComfyUI](https://github.com/Teutades/ComfyUI) — Interfaz gráfica, API y backend modular de modelos de difusión con nodos para inferencia local.
 - [ConvNeXt-V2](https://github.com/Teutades/ConvNeXt-V2) — Código publicado del modelo ConvNeXt V2.
@@ -416,6 +422,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [LASER](https://github.com/Teutades/LASER) — Representaciones de frases independientes del idioma.
 - [llama](https://github.com/Teutades/llama) — Código de inferencia para modelos Llama.
 - [LLaMA-LoRA-Tuner](https://github.com/Teutades/LLaMA-LoRA-Tuner) — Herramienta con interfaz para ajustar y probar modelos LoRA propios con LLaMA, ejecutable en Google Colab.
+- [llama.cpp](https://github.com/Teutades/llama.cpp) — Inferencia de modelos de lenguaje (LLM) en C/C++ eficiente en CPU y GPU, base de la IA local.
 - [LLMFuzzer](https://github.com/Teutades/LLMFuzzer) — Framework de código abierto para hacer fuzzing a modelos de lenguaje e integraciones con sus API.
 - [LocalCodeCli](https://github.com/Teutades/LocalCodeCli) — Proxy local para Claude Code y Codex con modelos NIM, Gemini, DeepSeek y Ollama.
 - [locally-uncensored](https://github.com/Teutades/locally-uncensored) — Estudio de IA local todo en uno para escritorio: chat, generación de imagen y vídeo y un agente de programación en una app gratuita y de código abierto para Windows y Linux, sin Docker, sin terminal y sin nube.
@@ -580,7 +587,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🧰 Utilidades</b> — 70 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Autilities">ver en GitHub</a></summary>
+<summary><b>🧰 Utilidades</b> — 73 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Autilities">ver en GitHub</a></summary>
 
 - [ADB-Toolkit](https://github.com/Teutades/ADB-Toolkit) — Kit de herramientas en shell para trabajar con ADB en dispositivos Android.
 - [anew](https://github.com/Teutades/anew) — Añade líneas nuevas a archivos omitiendo duplicados.
@@ -616,12 +623,14 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [gotemplate](https://github.com/Teutades/gotemplate) — Plantilla para proyectos en Go.
 - [guava](https://github.com/Teutades/guava) — Bibliotecas centrales de Google para Java.
 - [hacks](https://github.com/Teutades/hacks) — Colección de trucos y scripts puntuales.
+- [HandBrake](https://github.com/Teutades/HandBrake) — Transcodificador de vídeo libre y multiplataforma para convertir vídeos entre formatos.
 - [highway](https://github.com/Teutades/highway) — SIMD portable y de longitud variable con despacho en tiempo de ejecución.
 - [immich](https://github.com/Teutades/immich) — Tu propio Google Fotos autoalojado: copia y organiza fotos y vídeos en casa. [Guía](docs/herramientas-gratis-autoalojadas.md).
 - [jellyfin](https://github.com/Teutades/jellyfin) — Servidor multimedia autoalojado para películas, series y música en tele y móvil. [Guía](docs/herramientas-gratis-autoalojadas.md).
 - [hydra](https://github.com/Teutades/hydra) — Marco para configurar aplicaciones complejas de forma elegante.
 - [jargon](https://github.com/Teutades/jargon) — Proyecto de RedSiege; descripción original no disponible.
 - [jni-bind](https://github.com/Teutades/jni-bind) — Azúcar sintáctico avanzado para escribir código JNI eficiente y correcto en C++.
+- [KeePassXC](https://github.com/Teutades/KeePassXC) — Gestor de contraseñas multiplataforma y comunitario, port de KeePass Password Safe, con base de datos cifrada local.
 - [labs-prototypes](https://github.com/Teutades/labs-prototypes) — Prototipos de laboratorio de Google, sin descripción disponible.
 - [ladder](https://github.com/Teutades/ladder) — Proxy autoalojado para evitar muros de pago y eliminar cabeceras CORS de sitios web.
 - [MagicMirror](https://github.com/Teutades/MagicMirror) — Plataforma modular de espejo inteligente de código abierto convertible en asistente personal.
@@ -639,6 +648,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [Screenshooter](https://github.com/Teutades/Screenshooter) — Programa en C# para capturar la pantalla completa o grabar el escritorio del usuario.
 - [Scripts](https://github.com/Teutades/Scripts) — Trabajos de programación y scripting que no son proyectos independientes, pero pueden ser útiles.
 - [sheep](https://github.com/Teutades/sheep) — Proyecto Sheep de tomnomnom: «no sé dibujar».
+- [soulshale](https://github.com/Teutades/soulshale) — Servidor de Minecraft en Rust que busca jugar como Vanilla, rápido y ligero, ampliable con plugins. [Guía en castellano](docs/soulshale-minecraft-rust.md).
 - [syncthing](https://github.com/Teutades/syncthing) — Sincroniza carpetas entre móvil y ordenador sin nube, de forma continua y cifrada. [Guía](docs/herramientas-gratis-autoalojadas.md).
 - [sherlock](https://github.com/Teutades/sherlock) — Proyecto en Python denominado Sherlock, sin descripción pública disponible.
 - [soc2](https://github.com/Teutades/soc2) — Proyecto en TypeScript; descripción original no disponible.
