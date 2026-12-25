@@ -6,9 +6,9 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-832-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-833-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-153-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
-<a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-201-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
+<a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-202-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
 
 </div>
@@ -94,7 +94,7 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 
 | Tema | Tema | Tema |
 |:--|:--|:--|
-| [🛡️ **Ciberseguridad**<br><sub>201 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>153 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
+| [🛡️ **Ciberseguridad**<br><sub>202 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>153 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
 | [🧰 **Utilidades**<br><sub>67 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>65 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
 | [🌐 **Seguridad web**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security) | [💻 **Desarrollo web**<br><sub>29 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development) | [🎓 **Educación**<br><sub>26 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aeducation) |
 | [📊 **Ciencia de datos**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adata-science) | [🛜 **Redes**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Anetworking) | [⚙️ **DevOps**<br><sub>12 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adevops) |
@@ -131,7 +131,7 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 Despliega el tema que te interese. Cada repositorio lleva su descripción en español y, si es un fork, el enlace conserva su proyecto de origen en la descripción del repositorio.
 
 <details>
-<summary><b>🛡️ Ciberseguridad</b> — 201 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity">ver en GitHub</a></summary>
+<summary><b>🛡️ Ciberseguridad</b> — 202 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity">ver en GitHub</a></summary>
 
 - [1N3](https://github.com/Teutades/1N3) — Perfil de pentester senior, creador de Sn1per, con certificaciones OSCE, OSCP, CISSP y Security+.
 - [4n0n-BugHuntingV1.3](https://github.com/Teutades/4n0n-BugHuntingV1.3) — Fork de EastTimorGhostSecurity/4n0n-BugHuntingV1.3. Herramienta de caza de errores para pruebas de penetración autorizadas.
@@ -174,6 +174,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [CVE-2022-4944](https://github.com/Teutades/CVE-2022-4944) — Explotación de CVE-2022-4944 en KodExplorer hasta 4.49: CSRF para subir archivos arbitrarios.
 - [CVE-2023-38646](https://github.com/Teutades/CVE-2023-38646) — Herramientas automáticas para el exploit de Metabase CVE-2023-38646.
 - [CVE-2025-8088-Winrar-Tool](https://github.com/Teutades/CVE-2025-8088-Winrar-Tool) — Herramienta gráfica para crear archivos RAR que explotan la vulnerabilidad CVE-2025-8088 de WinRAR.
+- [cve](https://github.com/Teutades/cve) — Fork de trickest/cve. Recopila y actualiza CVE con sus pruebas de concepto públicas para buscar y priorizar exploits en laboratorio. [Guía en castellano](docs/buscar-exploits-cve.md).
 - [cvemap](https://github.com/Teutades/cvemap) — CLI moderna para explorar datos de vulnerabilidades con búsqueda, filtros y análisis.
 - [Cybersecurity-Projects](https://github.com/Teutades/Cybersecurity-Projects) — Fork de CarterPerez-dev/Cybersecurity-Projects. 70 proyectos de ciberseguridad con código y documentación; destacados: panel de amenazas en tiempo real, emulador HSM PKCS#11 en Zig y generador de canary tokens. [Guía en castellano](docs/tres-proyectos-ciberseguridad.md).
 - [cypher](https://github.com/Teutades/cypher) — Herramienta de criptografía para cifrar, descifrar y generar hashes.
