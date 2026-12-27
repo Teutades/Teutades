@@ -6,9 +6,9 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-849-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
-<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-157-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
-<a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-206-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-880-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-159-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
+<a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-210-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
 
 </div>
@@ -87,7 +87,7 @@ Sin buscadores, sin tutoriales en vídeo y sin IA: comunidad, paciencia y curios
 |:--|:--|
 | [📚 **Cursos-IA**](https://github.com/Teutades/Cursos-IA) | Repositorio con mis cursos y manuales de IA, su documentación y scripts: IA para el comercio de proximidad (400 h), IA para comercio y PYME (400 h, 70 % práctico) y arquitectura local de IA en Debian 13 con SuiteCRM, n8n y Ollama. 🔒 Privado: contiene material del profesor con respuestas. |
 | [🎓 **Cursos-IA-alumnado**](https://github.com/Teutades/Cursos-IA-alumnado) | Material público del alumnado, visible sin iniciar sesión: libros del alumno, presentaciones, ejercicios prácticos, exámenes y scripts de arquitectura local. Sin respuestas. |
-| [🎨 **Guías en castellano**](docs/terminos-diseno-ui.md) | Notas propias enlazadas desde el índice: [buscar y priorizar exploits](docs/buscar-exploits-cve.md), [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) y [cinco términos de diseño UI](docs/terminos-diseno-ui.md) y [AI Templates para Claude Code](docs/claude-code-templates.md) y [geolocalizar fotos con OSINT](docs/osint-geolocalizacion-fotos.md) y [Shannon, pentester con IA](docs/shannon-pentester-ia.md) y [cinco herramientas gratis autoalojadas](docs/herramientas-gratis-autoalojadas.md) y [Clover 35B con 8 GB de VRAM](docs/clover-35b-8gb.md) y [Soulshale, Minecraft en Rust](docs/soulshale-minecraft-rust.md) y [AgentVerse OS](docs/agentverse-os.md) y [cinco herramientas de seguridad para tu app](docs/cinco-herramientas-seguridad-app.md) y [Loyal 6GB, Qwen ternario](docs/loyal-6gb-qwen-ternario.md) y [Decepticon, red team con IA](docs/decepticon-red-team-ia.md) y [BlueTeam-Tools](docs/blueteam-tools.md) y [tres herramientas de privacidad y OPSEC](docs/tres-herramientas-privacidad-opsec.md). |
+| [🎨 **Guías en castellano**](docs/terminos-diseno-ui.md) | Notas propias enlazadas desde el índice: [buscar y priorizar exploits](docs/buscar-exploits-cve.md), [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) y [cinco términos de diseño UI](docs/terminos-diseno-ui.md) y [AI Templates para Claude Code](docs/claude-code-templates.md) y [geolocalizar fotos con OSINT](docs/osint-geolocalizacion-fotos.md) y [Shannon, pentester con IA](docs/shannon-pentester-ia.md) y [cinco herramientas gratis autoalojadas](docs/herramientas-gratis-autoalojadas.md) y [Clover 35B con 8 GB de VRAM](docs/clover-35b-8gb.md) y [Soulshale, Minecraft en Rust](docs/soulshale-minecraft-rust.md) y [AgentVerse OS](docs/agentverse-os.md) y [cinco herramientas de seguridad para tu app](docs/cinco-herramientas-seguridad-app.md) y [Loyal 6GB, Qwen ternario](docs/loyal-6gb-qwen-ternario.md) y [Decepticon, red team con IA](docs/decepticon-red-team-ia.md) y [BlueTeam-Tools](docs/blueteam-tools.md) y [tres herramientas de privacidad y OPSEC](docs/tres-herramientas-privacidad-opsec.md) y [DeskBox, organizador de escritorio](docs/deskbox.md) y [JailbreakSkill, red team de IA](docs/jailbreakskill.md) y [OpenUltron, asistente de voz local](docs/openultron.md). |
 
 ## 🎲 ¿Por dónde quieres empezar?
 
@@ -95,8 +95,8 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 
 | Tema | Tema | Tema |
 |:--|:--|:--|
-| [🛡️ **Ciberseguridad**<br><sub>206 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>157 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
-| [🧰 **Utilidades**<br><sub>73 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>65 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>47 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
+| [🛡️ **Ciberseguridad**<br><sub>210 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>159 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
+| [🧰 **Utilidades**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>67 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>47 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
 | [🌐 **Seguridad web**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security) | [💻 **Desarrollo web**<br><sub>29 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development) | [🎓 **Educación**<br><sub>26 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aeducation) |
 | [📊 **Ciencia de datos**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adata-science) | [🛜 **Redes**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Anetworking) | [⚙️ **DevOps**<br><sub>12 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adevops) |
 | [📟 **ESP32**<br><sub>23 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aesp32) | | |
@@ -132,7 +132,7 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 Despliega el tema que te interese. Cada repositorio lleva su descripción en español y, si es un fork, el enlace conserva su proyecto de origen en la descripción del repositorio.
 
 <details>
-<summary><b>🛡️ Ciberseguridad</b> — 206 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity">ver en GitHub</a></summary>
+<summary><b>🛡️ Ciberseguridad</b> — 210 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity">ver en GitHub</a></summary>
 
 - [1N3](https://github.com/Teutades/1N3) — Perfil de pentester senior, creador de Sn1per, con certificaciones OSCE, OSCP, CISSP y Security+.
 - [4n0n-BugHuntingV1.3](https://github.com/Teutades/4n0n-BugHuntingV1.3) — Fork de EastTimorGhostSecurity/4n0n-BugHuntingV1.3. Herramienta de caza de errores para pruebas de penetración autorizadas.
@@ -140,6 +140,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [a-better-antivirus](https://github.com/Teutades/a-better-antivirus) — Detecta infostealers en Windows con contraseñas y carteras señuelo que congelan el malware que las toca.
 - [AD-AssessmentKit](https://github.com/Teutades/AD-AssessmentKit) — Scripts Bash para auditar Active Directory: LDAP, Kerberos, SMB y vulnerabilidades como Zerologon y PetitPotam.
 - [Advanced-Process-Injection-Workshop](https://github.com/Teutades/Advanced-Process-Injection-Workshop) — Taller avanzado de inyección de procesos en C++.
+- [AirGuard](https://github.com/Teutades/AirGuard) — Protección contra el rastreo con AirTags y accesorios Find My: detecta rastreadores cercanos.
 - [androrat](https://github.com/Teutades/androrat) — Herramienta de acceso remoto para Android.
 - [anonphisher](https://github.com/Teutades/anonphisher) — Herramienta automatizada de phishing en Bash con más de 30 plantillas y ngrok integrado.
 - [Anthropic-Cybersecurity-Skills](https://github.com/Teutades/Anthropic-Cybersecurity-Skills) — 817 habilidades de ciberseguridad para agentes IA, mapeadas a MITRE ATT&CK y NIST.
@@ -155,6 +156,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [BigBountyRecon](https://github.com/Teutades/BigBountyRecon) — Reconocimiento inicial para bug bounty con 58 técnicas, Google dorks y herramientas de código abierto.
 - [BinaryExploitation](https://github.com/Teutades/BinaryExploitation) — Archivos de ejemplo sobre desbordamiento de búfer de un artículo.
 - [Black-Tool](https://github.com/Teutades/Black-Tool) — Suite de herramientas Black-Tool, versión 5.0.0.
+- [BlueTeam-Tools](https://github.com/Teutades/BlueTeam-Tools) — Herramientas y técnicas para blue team y respuesta a incidentes. [Guía en castellano](docs/blueteam-tools.md).
 - [Bounty_Hunter](https://github.com/Teutades/Bounty_Hunter) — Herramienta automatizada de bug bounty.
 - [browser-password-stealer](https://github.com/Teutades/browser-password-stealer) — Registrador de contraseñas de navegador con una carga útil muy pequeña.
 - [bugsy](https://github.com/Teutades/bugsy) — Herramienta CLI que corrige automáticamente vulnerabilidades de seguridad en el código.
@@ -313,8 +315,10 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [trivy](https://github.com/Teutades/trivy) — Escáner de vulnerabilidades, malas configuraciones, secretos y SBOM en contenedores, Kubernetes, repositorios y nube.
 - [TrojanCockroach](https://github.com/Teutades/TrojanCockroach) — Troyano espía sigiloso.
 - [Ultimate-RAT-Collection](https://github.com/Teutades/Ultimate-RAT-Collection) — Colección educativa de más de 500 creadores de troyanos clásicos y modernos.
+- [usbkill](https://github.com/Teutades/usbkill) — Interruptor anti-forense que apaga el equipo de inmediato si cambia un puerto USB.
 - [VenomRat-SourceCode](https://github.com/Teutades/VenomRat-SourceCode) — Código fuente de Venom RAT 6.0.3.
 - [VolWeb](https://github.com/Teutades/VolWeb) — Plataforma centralizada y mejorada de análisis de memoria.
+- [vopono](https://github.com/Teutades/vopono) — Ejecuta aplicaciones a través de túneles VPN (WireGuard/OpenVPN) con espacios de nombres de red temporales.
 - [vs-shellcode](https://github.com/Teutades/vs-shellcode) — Plantilla de shellcode para Visual Studio.
 - [wappalyzergo](https://github.com/Teutades/wappalyzergo) — Implementación en Go de alto rendimiento de la biblioteca de detección tecnológica Wappalyzer.
 - [WardrivingRaspberry](https://github.com/Teutades/WardrivingRaspberry) — Wardriving con Raspberry.
@@ -344,7 +348,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🤖 Inteligencia artificial</b> — 157 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
+<summary><b>🤖 Inteligencia artificial</b> — 159 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
 
 - [500-AI-Agents-Projects](https://github.com/Teutades/500-AI-Agents-Projects) — Colección de 500 casos de uso de agentes de IA en salud, finanzas, educación y comercio, con proyectos abiertos.
 - [abacusai-bot](https://github.com/Teutades/abacusai-bot) — Agentes personales gratuitos y de código abierto para aplicaciones de mensajería, herramientas y servicios.
@@ -450,6 +454,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [OpenJarvis](https://github.com/Teutades/OpenJarvis) — IA personal en dispositivos personales.
 - [openjutsu](https://github.com/Teutades/openjutsu) — Intercambio de personajes en vídeo con un clic, local y abierto, con ComfyUI y MiniMax H3.
 - [openset-llm](https://github.com/Teutades/openset-llm) — Inferencia local rápida de LLM en CPU, sin GPU y con 8 GB de RAM; servidor compatible con OpenAI.
+- [OpenUltron](https://github.com/Teutades/OpenUltron) — Asistente de voz local sobre OpenJarvis con modo Pilot para controlar el PC, pidiendo confirmación antes de acciones arriesgadas. [Guía en castellano](docs/openultron.md).
 - [openvino](https://github.com/Teutades/openvino) — Kit de código abierto para optimizar y desplegar inferencia de IA.
 - [orbax](https://github.com/Teutades/orbax) — Utilidades comunes de checkpoint y persistencia para usuarios de JAX.
 - [orca](https://github.com/Teutades/orca) — Ejecuta una flota de bots con tu suscripción en escritorio, móvil y entorno remoto.
@@ -492,6 +497,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [SyncMatch](https://github.com/Teutades/SyncMatch) — Estimación de correspondencias autosupervisada mediante registro multivista.
 - [system-prompts-and-models-of-ai-tools](https://github.com/Teutades/system-prompts-and-models-of-ai-tools) — Prompts de sistema, herramientas internas y modelos de herramientas de IA conocidas.
 - [TCDM](https://github.com/Teutades/TCDM) — Código de aprendizaje de manipulación diestra desde trayectorias y preagarres de objetos de ejemplo.
+- [ThowiShell](https://github.com/Teutades/ThowiShell) — Terminal web resiliente y servidor MCP en un solo binario Go para Linux y Windows: sesiones persistentes, OAuth 2.1 y secretos cifrados para agentes de IA; solo en LAN/Tailscale y VM aislada, corre como root. [Guía en castellano](docs/thowishell.md).
 - [visualblocks](https://github.com/Teutades/visualblocks) — Framework visual sin código para crear pipelines de ML conectando componentes.
 - [vizier](https://github.com/Teutades/vizier) — Interfaz de investigación en Python para optimización de caja negra e hiperparámetros, basada en Google Vizier.
 - [vizseq](https://github.com/Teutades/vizseq) — Kit de análisis para generación de lenguaje natural: traducción, subtítulos y resúmenes.
@@ -587,7 +593,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🧰 Utilidades</b> — 73 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Autilities">ver en GitHub</a></summary>
+<summary><b>🧰 Utilidades</b> — 74 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Autilities">ver en GitHub</a></summary>
 
 - [ADB-Toolkit](https://github.com/Teutades/ADB-Toolkit) — Kit de herramientas en shell para trabajar con ADB en dispositivos Android.
 - [anew](https://github.com/Teutades/anew) — Añade líneas nuevas a archivos omitiendo duplicados.
@@ -605,6 +611,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [CoreFreq](https://github.com/Teutades/CoreFreq) — Software de monitorización y ajuste de CPU para procesadores de 64 bits.
 - [cowtalks](https://github.com/Teutades/cowtalks) — Script de shell para charlas relámpago presentadas por una vaca.
 - [craft-anything](https://github.com/Teutades/craft-anything) — Entiende cómo funciona cualquier software y crea el tuyo propio.
+- [DeskBox](https://github.com/Teutades/DeskBox) — Organizador de escritorio para Windows, alternativa abierta a Fences, con widgets nativos WinUI 3 sobre carpetas reales. [Guía en castellano](docs/deskbox.md).
 - [diagram-design](https://github.com/Teutades/diagram-design) — Diseño editorial de diagramas HTML y SVG para agentes de código, con 52 tipos.
 - [DigDug](https://github.com/Teutades/DigDug) — Proyecto DigDug, sin descripción disponible.
 - [digitalbuildings](https://github.com/Teutades/digitalbuildings) — Ontología y SDK de edificios digitales usado por Google para gestionar sus edificios.
@@ -666,7 +673,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🔴 Red team</b> — 65 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Ared-team">ver en GitHub</a></summary>
+<summary><b>🔴 Red team</b> — 67 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Ared-team">ver en GitHub</a></summary>
 
 - [AggressorAssessor](https://github.com/Teutades/AggressorAssessor) — Scripts Aggressor para las fases de un test de penetración o evaluación red team.
 - [AM0N-Eye](https://github.com/Teutades/AM0N-Eye) — Proyecto AM0N-Eye orientado a equipo rojo.
@@ -683,6 +690,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [Claude-Red](https://github.com/Teutades/Claude-Red) — Biblioteca de habilidades de seguridad ofensiva para Claude, con metodología experta por superficie de ataque.
 - [Condor](https://github.com/Teutades/Condor) — Herramienta de evasión de antivirus y EDR.
 - [DCSync-To-Hashcat](https://github.com/Teutades/DCSync-To-Hashcat) — Realiza DCSync y extrae hashes en formato compatible con Hashcat.
+- [Decepticon](https://github.com/Teutades/Decepticon) — Agente autónomo de hacking con IA para equipos red team; solo en entornos autorizados. [Guía en castellano](docs/decepticon-red-team-ia.md).
 - [EDD](https://github.com/Teutades/EDD) — Enumeración de datos de dominio.
 - [Egress-Assess](https://github.com/Teutades/Egress-Assess) — Herramienta para probar la detección de exfiltración de datos salientes.
 - [emp3r0r2](https://github.com/Teutades/emp3r0r2) — Marco de postexplotación para Linux y Windows.
@@ -702,6 +710,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [icmpsh](https://github.com/Teutades/icmpsh) — Shell inversa sencilla sobre ICMP.
 - [Internal-Monologue](https://github.com/Teutades/Internal-Monologue) — Ataque de monólogo interno: recuperación de hashes NTLM sin tocar LSASS.
 - [Invoke-Obfuscation](https://github.com/Teutades/Invoke-Obfuscation) — Ofuscador de PowerShell.
+- [JailbreakSkill](https://github.com/Teutades/JailbreakSkill) — Red teaming automatizado de modelos de lenguaje con skills de jailbreak que evolucionan a partir de los fallos; solo sobre modelos propios o con autorización. [Guía en castellano](docs/jailbreakskill.md).
 - [JSshell](https://github.com/Teutades/JSshell) — Shell inversa y remota en JavaScript.
 - [moonwalk-back](https://github.com/Teutades/moonwalk-back) — Cubre huellas durante la explotación en Linux sin dejar rastros en registros ni marcas de tiempo.
 - [NativePayload_ReverseShell](https://github.com/Teutades/NativePayload_ReverseShell) — Código en C# de shell inversa nativa pensado para evadir antivirus.
