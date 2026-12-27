@@ -6,8 +6,8 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-880-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
-<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-159-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-885-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-163-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-210-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
 
@@ -95,11 +95,11 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 
 | Tema | Tema | Tema |
 |:--|:--|:--|
-| [🛡️ **Ciberseguridad**<br><sub>210 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>159 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
+| [🛡️ **Ciberseguridad**<br><sub>210 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>163 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
 | [🧰 **Utilidades**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>67 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>47 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
 | [🌐 **Seguridad web**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security) | [💻 **Desarrollo web**<br><sub>29 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development) | [🎓 **Educación**<br><sub>26 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aeducation) |
 | [📊 **Ciencia de datos**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adata-science) | [🛜 **Redes**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Anetworking) | [⚙️ **DevOps**<br><sub>12 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adevops) |
-| [📟 **ESP32**<br><sub>23 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aesp32) | | |
+| [📟 **ESP32**<br><sub>24 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aesp32) | | |
 | [🤖 **Automatización**<br><sub>10 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aautomation) | [🐧 **Linux**<br><sub>9 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Alinux) | [🪟 **Windows**<br><sub>6 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Awindows) |
 | [📡 **Seguridad inalámbrica**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Awireless-security) | [🧩 **Ingeniería inversa**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Areverse-engineering) | [📱 **Desarrollo móvil**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Amobile-development) |
 | [🔌 **Hardware**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ahardware-hacking) | [🏁 **Benchmarks**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Abenchmarking) | [💶 **Finanzas**<br><sub>1 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Afinance) |
@@ -348,7 +348,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🤖 Inteligencia artificial</b> — 159 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
+<summary><b>🤖 Inteligencia artificial</b> — 163 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
 
 - [500-AI-Agents-Projects](https://github.com/Teutades/500-AI-Agents-Projects) — Colección de 500 casos de uso de agentes de IA en salud, finanzas, educación y comercio, con proyectos abiertos.
 - [abacusai-bot](https://github.com/Teutades/abacusai-bot) — Agentes personales gratuitos y de código abierto para aplicaciones de mensajería, herramientas y servicios.
@@ -408,6 +408,8 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [freefall](https://github.com/Teutades/freefall) — Alternativa de código abierto a OpenAI Skydive: agente de voz y pantalla para macOS que funciona con cualquier modelo; hablas y hace clic.
 - [FreeVideo](https://github.com/Teutades/FreeVideo) — Generación de vídeo local con MiniMax H3, adaptable al hardware y con requisitos modestos.
 - [GodMode](https://github.com/Teutades/GodMode) — Navegador de chat con IA con acceso web completo a ChatGPT, Claude, Bard, Bing y Llama 2.
+- [gollm-api](https://github.com/Teutades/gollm-api) — Gateway LLM de texto en Go compatible con FreeLLMAPI, para centralizar proveedores de modelos. [Guía en castellano](docs/gollm-api.md).
+- [gopencode](https://github.com/Teutades/gopencode) — Clon 1:1 del TUI de OpenCode en Go puro, un solo binario estático sin Node. [Guía en castellano](docs/gopencode.md).
 - [graphify](https://github.com/Teutades/graphify) — Convierte código, docs y esquemas en un grafo de conocimiento consultable para agentes de IA.
 - [gsap-skills](https://github.com/Teutades/gsap-skills) — Skills oficiales de IA para usar GSAP correctamente en animaciones web.
 - [habitat-lab](https://github.com/Teutades/habitat-lab) — Biblioteca modular para entrenar agentes de IA incorporada en tareas y entornos variados.
@@ -464,6 +466,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [paxml](https://github.com/Teutades/paxml) — Marco de aprendizaje automático basado en JAX para entrenar modelos a gran escala.
 - [phone-harness](https://github.com/Teutades/phone-harness) — Permite que tu agente controle tu teléfono.
 - [phyre](https://github.com/Teutades/phyre) — Benchmark de razonamiento físico.
+- [pizarra-turso](https://github.com/Teutades/pizarra-turso) — Pizarra, chat, DM y secretos en Go sobre Turso para coordinación entre agentes. [Guía en castellano](docs/pizarra-turso.md).
 - [playtorch](https://github.com/Teutades/playtorch) — Marco para crear rápidamente experiencias de IA móvil.
 - [Portable-AI-USB](https://github.com/Teutades/Portable-AI-USB) — IA offline y portable desde USB en Windows y Mac, con Ollama, Llama 3 y AnythingLLM.
 - [ppuda](https://github.com/Teutades/ppuda) — Código de predicción de parámetros para arquitecturas profundas no vistas (NeurIPS 2021).
@@ -471,7 +474,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [pyrobot](https://github.com/Teutades/pyrobot) — Plataforma de investigación robótica de código abierto.
 - [pytorch3d](https://github.com/Teutades/pytorch3d) — Biblioteca de FAIR con componentes reutilizables de aprendizaje profundo con datos 3D.
 - [PyTouch](https://github.com/Teutades/PyTouch) — Biblioteca de aprendizaje automático para detección táctil.
-- [rattle](https://github.com/Teutades/rattle) — Proyecto de Anthropic sin descripción disponible.
+- [rattle](https://github.com/Teutades/rattle) — Lenguaje tipo Rust con tipos dependientes y contratos demostrados hasta los bytes x86-64 Linux; research preview de Anthropic, sin auditoría ni producción. [Guía en castellano](docs/rattle.md).
 - [rebuff](https://github.com/Teutades/rebuff) — Protege aplicaciones de IA frente a ataques de inyección de prompts.
 - [replica-skill](https://github.com/Teutades/replica-skill) — Once skills gratuitas de Claude para clonar, reconstruir y probar aplicaciones.
 - [repomix](https://github.com/Teutades/repomix) — Empaqueta un repositorio completo en un solo archivo listo para modelos de lenguaje y herramientas de IA.
@@ -497,6 +500,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [SyncMatch](https://github.com/Teutades/SyncMatch) — Estimación de correspondencias autosupervisada mediante registro multivista.
 - [system-prompts-and-models-of-ai-tools](https://github.com/Teutades/system-prompts-and-models-of-ai-tools) — Prompts de sistema, herramientas internas y modelos de herramientas de IA conocidas.
 - [TCDM](https://github.com/Teutades/TCDM) — Código de aprendizaje de manipulación diestra desde trayectorias y preagarres de objetos de ejemplo.
+- [thowi-mcp-auth](https://github.com/Teutades/thowi-mcp-auth) — OAuth 2 en servidor para servidores MCP en Go puro (AGPL-3.0). [Guía en castellano](docs/thowi-mcp-auth.md).
 - [ThowiShell](https://github.com/Teutades/ThowiShell) — Terminal web resiliente y servidor MCP en un solo binario Go para Linux y Windows: sesiones persistentes, OAuth 2.1 y secretos cifrados para agentes de IA; solo en LAN/Tailscale y VM aislada, corre como root. [Guía en castellano](docs/thowishell.md).
 - [visualblocks](https://github.com/Teutades/visualblocks) — Framework visual sin código para crear pipelines de ML conectando componentes.
 - [vizier](https://github.com/Teutades/vizier) — Interfaz de investigación en Python para optimización de caja negra e hiperparámetros, basada en Google Vizier.
@@ -991,7 +995,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>📟 ESP32</b> — 23 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aesp32">ver en GitHub</a></summary>
+<summary><b>📟 ESP32</b> — 24 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aesp32">ver en GitHub</a></summary>
 
 - [esp-idf](https://github.com/Teutades/esp-idf) — Fork de espressif/esp-idf. Framework oficial de desarrollo de Espressif para ESP32, ESP32-S, ESP32-C y ESP32-H: SDK, drivers, WiFi/Bluetooth y herramientas de compilación.
 - [arduino-esp32](https://github.com/Teutades/arduino-esp32) — Fork de espressif/arduino-esp32. Core oficial de Arduino para ESP32: programar el ESP32 con el entorno y las librerías de Arduino.
@@ -1016,6 +1020,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [project-starbeam](https://github.com/Teutades/project-starbeam) — Fork de dkyazzentwatwa/project-starbeam. Inhibidor ESP32 con cinco radios para investigación inalámbrica. Uso solo en laboratorio o entorno controlado y autorizado.
 - [BlueJammer-V2](https://github.com/Teutades/BlueJammer-V2) — Fork de EmenstaNougat/BlueJammer-V2. Plataforma de investigación RF de dos placas: motor ESP32 con hasta cuatro nRF24L01 y controlador web BW16 de 5 GHz, pantalla OLED e interfaz web. Uso solo en laboratorio o entorno controlado y autorizado.
 - [ESP32-Deauther](https://github.com/Teutades/ESP32-Deauther) — Fork de tesa-klebeband/ESP32-Deauther. Proyecto ESP32 para desautenticar estaciones de redes WiFi en pruebas controladas. Uso solo en laboratorio o entorno controlado y autorizado.
+- [Wav32](https://github.com/Teutades/Wav32) — Fork de ThowiLabs/Wav32. Router Wi-Fi NAT para ESP32-CAM con panel web, firmware original MIT. Uso solo en laboratorio o entorno controlado y autorizado. [Guía en castellano](docs/wav32.md).
 
 </details>
 
