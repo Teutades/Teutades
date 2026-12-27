@@ -6,8 +6,8 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-885-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
-<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-163-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-890-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-168-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-210-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
 
@@ -87,7 +87,7 @@ Sin buscadores, sin tutoriales en vídeo y sin IA: comunidad, paciencia y curios
 |:--|:--|
 | [📚 **Cursos-IA**](https://github.com/Teutades/Cursos-IA) | Repositorio con mis cursos y manuales de IA, su documentación y scripts: IA para el comercio de proximidad (400 h), IA para comercio y PYME (400 h, 70 % práctico) y arquitectura local de IA en Debian 13 con SuiteCRM, n8n y Ollama. 🔒 Privado: contiene material del profesor con respuestas. |
 | [🎓 **Cursos-IA-alumnado**](https://github.com/Teutades/Cursos-IA-alumnado) | Material público del alumnado, visible sin iniciar sesión: libros del alumno, presentaciones, ejercicios prácticos, exámenes y scripts de arquitectura local. Sin respuestas. |
-| [🎨 **Guías en castellano**](docs/terminos-diseno-ui.md) | Notas propias enlazadas desde el índice: [buscar y priorizar exploits](docs/buscar-exploits-cve.md), [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) y [cinco términos de diseño UI](docs/terminos-diseno-ui.md) y [AI Templates para Claude Code](docs/claude-code-templates.md) y [geolocalizar fotos con OSINT](docs/osint-geolocalizacion-fotos.md) y [Shannon, pentester con IA](docs/shannon-pentester-ia.md) y [cinco herramientas gratis autoalojadas](docs/herramientas-gratis-autoalojadas.md) y [Clover 35B con 8 GB de VRAM](docs/clover-35b-8gb.md) y [Soulshale, Minecraft en Rust](docs/soulshale-minecraft-rust.md) y [AgentVerse OS](docs/agentverse-os.md) y [cinco herramientas de seguridad para tu app](docs/cinco-herramientas-seguridad-app.md) y [Loyal 6GB, Qwen ternario](docs/loyal-6gb-qwen-ternario.md) y [Decepticon, red team con IA](docs/decepticon-red-team-ia.md) y [BlueTeam-Tools](docs/blueteam-tools.md) y [tres herramientas de privacidad y OPSEC](docs/tres-herramientas-privacidad-opsec.md) y [DeskBox, organizador de escritorio](docs/deskbox.md) y [JailbreakSkill, red team de IA](docs/jailbreakskill.md) y [OpenUltron, asistente de voz local](docs/openultron.md) y [Nemotron Cascade-3 30B-A3B](docs/nemotron-cascade-3.md). |
+| [🎨 **Guías en castellano**](docs/terminos-diseno-ui.md) | Notas propias enlazadas desde el índice: [buscar y priorizar exploits](docs/buscar-exploits-cve.md), [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) y [cinco términos de diseño UI](docs/terminos-diseno-ui.md) y [AI Templates para Claude Code](docs/claude-code-templates.md) y [geolocalizar fotos con OSINT](docs/osint-geolocalizacion-fotos.md) y [Shannon, pentester con IA](docs/shannon-pentester-ia.md) y [cinco herramientas gratis autoalojadas](docs/herramientas-gratis-autoalojadas.md) y [Clover 35B con 8 GB de VRAM](docs/clover-35b-8gb.md) y [Soulshale, Minecraft en Rust](docs/soulshale-minecraft-rust.md) y [AgentVerse OS](docs/agentverse-os.md) y [cinco herramientas de seguridad para tu app](docs/cinco-herramientas-seguridad-app.md) y [Loyal 6GB, Qwen ternario](docs/loyal-6gb-qwen-ternario.md) y [Decepticon, red team con IA](docs/decepticon-red-team-ia.md) y [BlueTeam-Tools](docs/blueteam-tools.md) y [tres herramientas de privacidad y OPSEC](docs/tres-herramientas-privacidad-opsec.md) y [DeskBox, organizador de escritorio](docs/deskbox.md) y [JailbreakSkill, red team de IA](docs/jailbreakskill.md) y [OpenUltron, asistente de voz local](docs/openultron.md) y [Nemotron Cascade-3 30B-A3B](docs/nemotron-cascade-3.md) y [Eigent, multiagente de escritorio](docs/eigent.md) y [AgenticRL-Bench](docs/agenticrl-bench.md) y [Toolathlon-Gym](docs/toolathlon-gym.md) y [skills y plugins de Eigent](docs/eigent-skills-plugins.md). |
 
 ## 🎲 ¿Por dónde quieres empezar?
 
@@ -95,7 +95,7 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 
 | Tema | Tema | Tema |
 |:--|:--|:--|
-| [🛡️ **Ciberseguridad**<br><sub>210 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>163 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
+| [🛡️ **Ciberseguridad**<br><sub>210 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>168 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
 | [🧰 **Utilidades**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>67 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>47 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
 | [🌐 **Seguridad web**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security) | [💻 **Desarrollo web**<br><sub>29 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development) | [🎓 **Educación**<br><sub>26 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aeducation) |
 | [📊 **Ciencia de datos**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adata-science) | [🛜 **Redes**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Anetworking) | [⚙️ **DevOps**<br><sub>12 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adevops) |
@@ -348,14 +348,16 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🤖 Inteligencia artificial</b> — 163 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
+<summary><b>🤖 Inteligencia artificial</b> — 168 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
 
 - [500-AI-Agents-Projects](https://github.com/Teutades/500-AI-Agents-Projects) — Colección de 500 casos de uso de agentes de IA en salud, finanzas, educación y comercio, con proyectos abiertos.
 - [abacusai-bot](https://github.com/Teutades/abacusai-bot) — Agentes personales gratuitos y de código abierto para aplicaciones de mensajería, herramientas y servicios.
 - [aepsych](https://github.com/Teutades/aepsych) — Herramienta de experimentación adaptativa en psicofísica y percepción, sobre GPyTorch y BoTorch.
+- [agent-plugins](https://github.com/Teutades/agent-plugins) — Plugins MCP para agentes de programación en Eigent: GitHub, Slack, Playwright y más. [Guía en castellano](docs/eigent-skills-plugins.md).
 - [Agent-Reach](https://github.com/Teutades/Agent-Reach) — Da a tu agente de IA acceso a internet para leer y buscar en redes y GitHub desde una CLI sin pagar API.
 - [agent-skills](https://github.com/Teutades/agent-skills) — Habilidades de ingeniería de nivel de producción para agentes de programación con IA.
 - [agenticos](https://github.com/Teutades/agenticos) — Plataforma de agentes de IA autoalojada y de código abierto, con chat, RAG, habilidades, navegador, MCP, presupuestos y auditoría.
+- [agenticrl-bench](https://github.com/Teutades/agenticrl-bench) — Benchmark de ingeniería RL agéntica real: 22 tareas Harbor reconstruidas de incidentes reales. [Guía en castellano](docs/agenticrl-bench.md).
 - [AgentVerse-OS](https://github.com/Teutades/AgentVerse-OS) — Nube personal en un solo servidor para un desarrollador y sus agentes de IA, con acceso solo por Tailscale. [Guía en castellano](docs/agentverse-os.md).
 - [ai-site-cloner](https://github.com/Teutades/ai-site-cloner) — Clona webs en apps Next.js con IA, extracción con Playwright y control de calidad visual.
 - [anatomy-skill](https://github.com/Teutades/anatomy-skill) — Skill de agente para crear ilustraciones isométricas interactivas de máquinas y sistemas en SVG, con efectos WebGL y 3D.
@@ -396,6 +398,8 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [Detic](https://github.com/Teutades/Detic) — Código de detección de veinte mil clases con supervisión a nivel de imagen.
 - [dynamic_stereo](https://github.com/Teutades/dynamic_stereo) — DynamicStereo: profundidad dinámica coherente a partir de vídeos estéreo, CVPR 2023.
 - [ECC](https://github.com/Teutades/ECC) — Optimización de agentes: habilidades, memoria, seguridad y desarrollo guiado por investigación.
+- [eigent](https://github.com/Teutades/eigent) — Espacio de trabajo multiagente de escritorio abierto, alternativa a Claude Cowork, con modelos locales Ollama/vLLM y MCP. [Guía en castellano](docs/eigent.md).
+- [eigent-agent-skills](https://github.com/Teutades/eigent-agent-skills) — Skills de agentes para construir Eigent y trabajar con agentes de programación. [Guía en castellano](docs/eigent-skills-plugins.md).
 - [EmbodiedQA](https://github.com/Teutades/EmbodiedQA) — Entrenamiento de agentes encarnados que responden preguntas en entornos.
 - [EVA](https://github.com/Teutades/EVA) — Agente de pruebas de penetración asistido por IA, con orientación de ataque estructurada y análisis contextual.
 - [fairseq](https://github.com/Teutades/fairseq) — Kit de Facebook AI Research para modelos secuencia a secuencia, escrito en Python.
@@ -503,6 +507,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [TCDM](https://github.com/Teutades/TCDM) — Código de aprendizaje de manipulación diestra desde trayectorias y preagarres de objetos de ejemplo.
 - [thowi-mcp-auth](https://github.com/Teutades/thowi-mcp-auth) — OAuth 2 en servidor para servidores MCP en Go puro (AGPL-3.0). [Guía en castellano](docs/thowi-mcp-auth.md).
 - [ThowiShell](https://github.com/Teutades/ThowiShell) — Terminal web resiliente y servidor MCP en un solo binario Go para Linux y Windows: sesiones persistentes, OAuth 2.1 y secretos cifrados para agentes de IA; solo en LAN/Tailscale y VM aislada, corre como root. [Guía en castellano](docs/thowishell.md).
+- [toolathlon_gym](https://github.com/Teutades/toolathlon_gym) — Gimnasio de 503 tareas multiherramienta con 25 servidores MCP para entrenar y evaluar agentes. [Guía en castellano](docs/toolathlon-gym.md).
 - [visualblocks](https://github.com/Teutades/visualblocks) — Framework visual sin código para crear pipelines de ML conectando componentes.
 - [vizier](https://github.com/Teutades/vizier) — Interfaz de investigación en Python para optimización de caja negra e hiperparámetros, basada en Google Vizier.
 - [vizseq](https://github.com/Teutades/vizseq) — Kit de análisis para generación de lenguaje natural: traducción, subtítulos y resúmenes.
