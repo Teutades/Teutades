@@ -379,7 +379,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [CL-LNS](https://github.com/Teutades/CL-LNS) — Código ICML 2023: búsqueda en vecindarios grandes para programación lineal entera con aprendizaje contrastivo.
 - [Claude-Code-Game-Studios](https://github.com/Teutades/Claude-Code-Game-Studios) — Convierte Claude Code en un estudio completo de desarrollo de juegos con agentes de IA y habilidades de flujo de trabajo.
 - [claude-code-templates](https://github.com/Teutades/claude-code-templates) — AI Templates: catálogo y CLI de componentes para Claude Code (skills, subagentes, comandos, hooks y MCP) listos para instalar. [Guía en castellano](docs/claude-code-templates.md).
-- [CLI-Anything](https://github.com/Teutades/CLI-Anything) — Herramientas para hacer cualquier software utilizable por agentes mediante CLI.
+- [CLI-Anything](https://github.com/Teutades/CLI-Anything) — Genera interfaces CLI para que agentes manejen programas gráficos reales (GIMP, Blender, OBS, n8n…) y catálogo CLI-Hub con decenas listas. [Guía en castellano](docs/cli-anything.md).
 - [clover-35b-guia-8gb](https://github.com/Teutades/clover-35b-guia-8gb) — Guía en español para ejecutar Clover 35B-A3B en Windows con 8 GB de VRAM y apoyo de RAM. [Guía en castellano](docs/clover-35b-8gb.md).
 - [Codync](https://github.com/Teutades/Codync) — Alternativa abierta a Grok Bot para hablar con agentes de IA propios desde varios dispositivos, en Rust.
 - [ComfyUI](https://github.com/Teutades/ComfyUI) — Interfaz gráfica, API y backend modular de modelos de difusión con nodos para inferencia local.
