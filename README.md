@@ -6,7 +6,7 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-900-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-904-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-168-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-210-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
@@ -381,6 +381,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [claude-code-templates](https://github.com/Teutades/claude-code-templates) — AI Templates: catálogo y CLI de componentes para Claude Code (skills, subagentes, comandos, hooks y MCP) listos para instalar. [Guía en castellano](docs/claude-code-templates.md).
 - [CLI-Anything](https://github.com/Teutades/CLI-Anything) — Genera interfaces CLI para que agentes manejen programas gráficos reales (GIMP, Blender, OBS, n8n…) y catálogo CLI-Hub con decenas listas. [Guía en castellano](docs/cli-anything.md).
 - [clover-35b-guia-8gb](https://github.com/Teutades/clover-35b-guia-8gb) — Guía en español para ejecutar Clover 35B-A3B en Windows con 8 GB de VRAM y apoyo de RAM. [Guía en castellano](docs/clover-35b-8gb.md).
+- [OpenMAIC](https://github.com/Teutades/OpenMAIC) — Aula interactiva multiagente: un tema o documento se convierte en clase con profesor y compañeros de IA, pizarra, tests y corrección. [Guía en castellano](docs/openmaic.md).
 - [Codync](https://github.com/Teutades/Codync) — Alternativa abierta a Grok Bot para hablar con agentes de IA propios desde varios dispositivos, en Rust.
 - [ComfyUI](https://github.com/Teutades/ComfyUI) — Interfaz gráfica, API y backend modular de modelos de difusión con nodos para inferencia local.
 - [ConvNeXt-V2](https://github.com/Teutades/ConvNeXt-V2) — Código publicado del modelo ConvNeXt V2.
