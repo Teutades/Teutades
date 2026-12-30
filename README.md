@@ -6,8 +6,8 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-904-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
-<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-168-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-918-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-169-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-210-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
 
@@ -95,7 +95,7 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 
 | Tema | Tema | Tema |
 |:--|:--|:--|
-| [🛡️ **Ciberseguridad**<br><sub>210 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>168 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
+| [🛡️ **Ciberseguridad**<br><sub>210 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity) | [🤖 **Inteligencia artificial**<br><sub>169 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence) | [🎯 **Pentesting**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Apentesting) |
 | [🧰 **Utilidades**<br><sub>74 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Autilities) | [🔴 **Red team**<br><sub>67 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ared-team) | [🔎 **OSINT**<br><sub>47 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aosint) |
 | [🌐 **Seguridad web**<br><sub>45 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-security) | [💻 **Desarrollo web**<br><sub>29 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aweb-development) | [🎓 **Educación**<br><sub>26 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aeducation) |
 | [📊 **Ciencia de datos**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adata-science) | [🛜 **Redes**<br><sub>22 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Anetworking) | [⚙️ **DevOps**<br><sub>12 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adevops) |
@@ -103,7 +103,7 @@ Pulsa una tarjeta y GitHub te mostrará solo los repositorios de ese tema. Abajo
 | [🤖 **Automatización**<br><sub>10 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Aautomation) | [🐧 **Linux**<br><sub>9 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Alinux) | [🪟 **Windows**<br><sub>6 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Awindows) |
 | [📡 **Seguridad inalámbrica**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Awireless-security) | [🧩 **Ingeniería inversa**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Areverse-engineering) | [📱 **Desarrollo móvil**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Amobile-development) |
 | [🔌 **Hardware**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Ahardware-hacking) | [🏁 **Benchmarks**<br><sub>2 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Abenchmarking) | [💶 **Finanzas**<br><sub>1 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Afinance) |
-| [🧬 **Forense digital**<br><sub>1 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adigital-forensics) | [🎮 **Videojuegos**<br><sub>1 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Agame-development) | [🧪 **Pruebas de software**<br><sub>1 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Asoftware-testing) |
+| [🧬 **Forense digital**<br><sub>1 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Adigital-forensics) | [🎮 **Videojuegos**<br><sub>6 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Agame-development) | [🧪 **Pruebas de software**<br><sub>1 repositorios</sub>](https://github.com/Teutades?tab=repositories&q=topic%3Asoftware-testing) |
 
 ## ⭐ Proyectos propios destacados
 
@@ -348,7 +348,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🤖 Inteligencia artificial</b> — 168 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
+<summary><b>🤖 Inteligencia artificial</b> — 169 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
 
 - [500-AI-Agents-Projects](https://github.com/Teutades/500-AI-Agents-Projects) — Colección de 500 casos de uso de agentes de IA en salud, finanzas, educación y comercio, con proyectos abiertos.
 - [abacusai-bot](https://github.com/Teutades/abacusai-bot) — Agentes personales gratuitos y de código abierto para aplicaciones de mensajería, herramientas y servicios.
@@ -516,6 +516,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [vocoder-benchmark](https://github.com/Teutades/vocoder-benchmark) — Repositorio para comparar vocoders neuronales por calidad y velocidad.
 - [voicebox](https://github.com/Teutades/voicebox) — Estudio de voz con IA libre: clona, dicta y crea.
 - [VoxCPM](https://github.com/Teutades/VoxCPM) — TTS multilingüe sin tokenizador para generación de voz, diseño creativo y clonación realista.
+- [wondelai-skills](https://github.com/Teutades/wondelai-skills) — 67 skills de agente basadas en libros de negocio, diseño UX/UI y código para Claude, Codex, Cursor y otros agentes. [Guía en castellano](docs/wondelai-skills-ux.md).
 - [worm-gpt](https://github.com/Teutades/worm-gpt) — CLI para interactuar con LLM vía OpenRouter, con varios modelos e idioma automático.
 - [xformers](https://github.com/Teutades/xformers) — Bloques Transformer optimizados y componibles, fáciles de modificar.
 - [XNNPACK](https://github.com/Teutades/XNNPACK) — Operadores eficientes de inferencia de redes neuronales para móvil, servidor y web.
@@ -1129,9 +1130,14 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🎮 Videojuegos</b> — 1 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Agame-development">ver en GitHub</a></summary>
+<summary><b>🎮 Videojuegos</b> — 6 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Agame-development">ver en GitHub</a></summary>
 
+- [cyclopsLevelBuilder](https://github.com/Teutades/cyclopsLevelBuilder) — Constructor de niveles por bloques dentro del editor de Godot 4.
 - [estella](https://github.com/Teutades/estella) — Motor de juegos 2D y 3D rápido con SDK TypeScript, núcleo C++/WebAssembly y editor visual.
+- [godot-road-generator](https://github.com/Teutades/godot-road-generator) — Generador de carreteras 3D y tráfico que sigue carriles para Godot 4.
+- [limboai](https://github.com/Teutades/limboai) — Árboles de comportamiento y máquinas de estados para IA de enemigos en Godot 4.
+- [Sky3D](https://github.com/Teutades/Sky3D) — Ciclo día/noche atmosférico con sol, luna, estrellas y nubes para Godot 4.
+- [Terrain3D](https://github.com/Teutades/Terrain3D) — Terreno 3D editable de alto rendimiento para Godot 4, hasta 65,5×65,5 km.
 
 </details>
 
