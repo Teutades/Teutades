@@ -6,7 +6,7 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-922-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-923-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-169-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-210-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
@@ -386,6 +386,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [Codync](https://github.com/Teutades/Codync) — Alternativa abierta a Grok Bot para hablar con agentes de IA propios desde varios dispositivos, en Rust.
 - [ComfyUI](https://github.com/Teutades/ComfyUI) — Interfaz gráfica, API y backend modular de modelos de difusión con nodos para inferencia local.
 - [ConvNeXt-V2](https://github.com/Teutades/ConvNeXt-V2) — Código publicado del modelo ConvNeXt V2.
+- [console-skill](https://github.com/Teutades/console-skill) — 11 skills de Claude para portar juegos de PS2 que posees a PC nativo con PS2Recomp: ingeniería inversa, gráficos, backend, mandos y mods. Solo con tu disco, sin ISOs ni BIOS. [Guía en castellano](docs/console-skill.md).
 - [cua](https://github.com/Teutades/cua) — Control de ordenadores con IA: controladores abiertos, entornos aislados multiplataforma y benchmarks.
 - [cyber-security-llm-agents](https://github.com/Teutades/cyber-security-llm-agents) — Colección de agentes LLM para tareas habituales de ciberseguridad.
 - [d2go](https://github.com/Teutades/d2go) — Kit de herramientas para aprendizaje profundo eficiente.
