@@ -6,7 +6,7 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-918-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-922-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-169-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-210-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
@@ -348,7 +348,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 </details>
 
 <details>
-<summary><b>🤖 Inteligencia artificial</b> — 169 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
+<summary><b>🤖 Inteligencia artificial</b> — 170 repositorios &nbsp;·&nbsp; <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence">ver en GitHub</a></summary>
 
 - [500-AI-Agents-Projects](https://github.com/Teutades/500-AI-Agents-Projects) — Colección de 500 casos de uso de agentes de IA en salud, finanzas, educación y comercio, con proyectos abiertos.
 - [abacusai-bot](https://github.com/Teutades/abacusai-bot) — Agentes personales gratuitos y de código abierto para aplicaciones de mensajería, herramientas y servicios.
@@ -370,6 +370,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [awesome-claude-skills](https://github.com/Teutades/awesome-claude-skills) — Lista seleccionada de habilidades, recursos y herramientas para personalizar flujos de trabajo con Claude AI.
 - [awesome-generative-ai-apps](https://github.com/Teutades/awesome-generative-ai-apps) — Más de 50 apps de IA generativa de código abierto para clonar y desplegar: imagen, vídeo y plantillas SaaS.
 - [book-to-skill](https://github.com/Teutades/book-to-skill) — Convierte libros técnicos en PDF en skills para Claude Code, listas para estudiar y consultar.
+- [blood](https://github.com/Teutades/blood) — Lenguaje de sistemas de Anomaly (OpenCode) pensado para agentes de IA: comprobación incremental, efectos tipados en cada firma y pruebas por propiedades. Pre-alfa, no producción. [Guía en castellano](docs/blood.md).
 - [cai](https://github.com/Teutades/cai) — Cybersecurity AI (CAI), marco de trabajo para seguridad con IA.
 - [Cairn](https://github.com/Teutades/Cairn) — Motor de búsqueda en espacio de estados con IA de propósito general, validado en pentesting autónomo.
 - [call-me](https://github.com/Teutades/call-me) — Plugin mínimo que permite a Claude Code llamarte por teléfono.
