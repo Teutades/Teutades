@@ -504,6 +504,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [svg](https://github.com/Teutades/svg) — Sobre el gradiente de valor estocástico basado en modelos para aprendizaje por refuerzo continuo.
 - [SWE-bench](https://github.com/Teutades/SWE-bench) — Banco de pruebas: ¿pueden los modelos de lenguaje resolver issues reales de GitHub?
 - [SyncMatch](https://github.com/Teutades/SyncMatch) — Estimación de correspondencias autosupervisada mediante registro multivista.
+- [skills-vercel](https://github.com/Teutades/skills-vercel) — CLI abierto de Vercel para buscar e instalar skills de agentes: incluye find-skills, la skill que encuentra las demás en skills.sh. [Guía en castellano](docs/find-skills.md).
 - [system-prompts-and-models-of-ai-tools](https://github.com/Teutades/system-prompts-and-models-of-ai-tools) — Prompts de sistema, herramientas internas y modelos de herramientas de IA conocidas.
 - [TCDM](https://github.com/Teutades/TCDM) — Código de aprendizaje de manipulación diestra desde trayectorias y preagarres de objetos de ejemplo.
 - [thowi-mcp-auth](https://github.com/Teutades/thowi-mcp-auth) — OAuth 2 en servidor para servidores MCP en Go puro (AGPL-3.0). [Guía en castellano](docs/thowi-mcp-auth.md).
