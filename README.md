@@ -398,7 +398,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [detectron2](https://github.com/Teutades/detectron2) — Plataforma de detección de objetos, segmentación y reconocimiento visual.
 - [Detic](https://github.com/Teutades/Detic) — Código de detección de veinte mil clases con supervisión a nivel de imagen.
 - [dynamic_stereo](https://github.com/Teutades/dynamic_stereo) — DynamicStereo: profundidad dinámica coherente a partir de vídeos estéreo, CVPR 2023.
-- [ECC](https://github.com/Teutades/ECC) — Optimización de agentes: habilidades, memoria, seguridad y desarrollo guiado por investigación.
+- [ECC](https://github.com/Teutades/ECC) — Sistema de optimización de agentes de programación: 72 agentes especializados, skills reutilizables, memoria, hooks y revisión con contexto fresco. [Guía en castellano](docs/ecc.md).
 - [eigent](https://github.com/Teutades/eigent) — Espacio de trabajo multiagente de escritorio abierto, alternativa a Claude Cowork, con modelos locales Ollama/vLLM y MCP. [Guía en castellano](docs/eigent.md).
 - [eigent-agent-skills](https://github.com/Teutades/eigent-agent-skills) — Skills de agentes para construir Eigent y trabajar con agentes de programación. [Guía en castellano](docs/eigent-skills-plugins.md).
 - [EmbodiedQA](https://github.com/Teutades/EmbodiedQA) — Entrenamiento de agentes encarnados que responden preguntas en entornos.
