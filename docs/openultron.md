@@ -4,7 +4,7 @@ Asistente personal de código abierto que se activa por voz, responde hablando, 
 
 - Original: [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron)
 - Base: [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis), cuyo fork ya existe en [Teutades/OpenJarvis](https://github.com/Teutades/OpenJarvis).
-- Licencia: Apache-2.0. A 25/12/2026, unas 4.130 estrellas y 655 forks; proyecto muy activo y con muchos cambios, así que conviene fijar la revisión probada antes de usarlo en serio.
+- Licencia: Apache-2.0. Verificado el 01/01/2027: 6.551 estrellas, 1.109 forks, 287 commits y actividad el 30/12/2026; proyecto muy activo y con muchos cambios, así que conviene fijar la revisión probada antes de usarlo en serio. El fork de esta cuenta ya existía y va 58 commits por detrás del original.
 
 ## Qué hace
 
@@ -12,18 +12,18 @@ Asistente personal de código abierto que se activa por voz, responde hablando, 
 - **Pantalla y aplicaciones**: abre programas, explica lo que se ve en pantalla con un modelo de visión y, en modo Pilot, usa la automatización de la interfaz de Windows para pulsar botones y rellenar campos. El proyecto dice que pide confirmación antes de acciones arriesgadas.
 - **Correo y calendario**: puede leer Gmail y Google Calendar y preparar borradores; no debería enviar correo sin aprobación expresa.
 - **Modelos**: funciona con claves gratuitas de proveedores como NVIDIA u OpenRouter, o sin internet con Ollama local. «Gratis» depende de los límites y condiciones de cada proveedor; el modo realmente privado es el local.
-- **Otras superficies**: orbe flotante y HUD en el escritorio, servidor y CLI también en macOS y Linux, y bot de Telegram para texto y notas de voz. Pilot y el orbe son de Windows 10/11; el reel también anuncia Android, pero hay que comprobar en el repositorio qué parte está publicada y con qué permisos antes de instalar nada en el móvil.
+- **Otras superficies**: orbe flotante y HUD en el escritorio, servidor y CLI también en macOS y Linux, y bot de Telegram para texto y notas de voz. Pilot y el orbe son de Windows 10/11. Android ya está publicado como versión de prueba 1.0.12 en APK arm64 fuera de Play Store, con Pilot en Android 11+ y español en el teléfono; antes de instalarlo hay que revisar permisos de accesibilidad, notificaciones y cámara, porque son justamente los que le dan manos y ojos.
 
 ## Requisitos e instalación orientativa
 
-Windows 10 u 11 para la experiencia completa, Python 3.11–3.13 con `uv`, Node.js 22 o superior, micrófono y, para el modo sin internet y la visión local, Ollama con un modelo adecuado al hardware.
+Windows 10 u 11 para la experiencia completa en PC, `uv`, Node.js 22.22 o superior, micrófono y, para el modo sin internet y la visión local, Ollama con un modelo adecuado al hardware. En Android, APK de prueba arm64; el modelo Gemma en el propio teléfono pide del orden de 2,5 GB de descarga y rinde mejor con 6 GB de RAM o más.
 
 ```powershell
 git clone https://github.com/codeWithNitish01/OpenUltron.git
 cd OpenUltron
 ```
 
-Después sigue el README del repositorio para instalar los extras de escritorio, voz y navegador y el frontend del HUD; los comandos cambian deprisa en un proyecto tan activo. Las claves de API van en la configuración local prevista por el proyecto, nunca en el repositorio ni en capturas.
+Después sigue el README del repositorio: `uv sync --extra desktop --extra voice --extra ultron-desktop --extra browser`, instalación del frontend y arranque con `Start Ultron.cmd`. Los comandos cambian deprisa en un proyecto tan activo. El «en menos de 10 minutos» del reel es plausible para clonar e instalar con una clave gratuita ya a mano, pero no incluye descargar un modelo local ni conceder y auditar permisos de Gmail, Calendar o accesibilidad. Las claves de API van en la configuración local prevista por el proyecto, nunca en el repositorio ni en capturas.
 
 ## Seguridad: es un agente con manos
 
