@@ -6,7 +6,7 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-926-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-927-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-171-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-210-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
@@ -428,6 +428,7 @@ Despliega el tema que te interese. Cada repositorio lleva su descripción en esp
 - [ImageBind](https://github.com/Teutades/ImageBind) — ImageBind: un único espacio de embeddings para unir todas las modalidades.
 - [InterWild](https://github.com/Teutades/InterWild) — Implementación en PyTorch de recuperación 3D de manos en interacción, CVPR 2023.
 - [ingenieria-ia-5-proyectos](https://github.com/Teutades/ingenieria-ia-5-proyectos) — Cinco sistemas de ingeniería de IA completos y ejecutables en local, código propio en castellano: documentos RAG con citas, recepcionista de voz, facturas OCR con revisión humana, investigación citada y evaluación con regresión. Implantación en Linux, Windows y macOS.
+- [manual-primer-agente-claude-code](https://github.com/Teutades/manual-primer-agente-claude-code) — Manual completo en castellano para crear tu primer agente de IA con Claude Code: instalación, permisos, encargo maestro, seguridad, Git, plantillas y proyecto guiado de reseñas.
 - [jadx-mcp-server](https://github.com/Teutades/jadx-mcp-server) — Servidor MCP para el plugin JADX-AI de análisis de Android.
 - [jan](https://github.com/Teutades/jan) — Alternativa de código abierto a ChatGPT que funciona 100 % sin conexión en tu ordenador.
 - [jarvis-assistant-vocal](https://github.com/Teutades/jarvis-assistant-vocal) — Asistente vocal local en francés con Claude u Ollama, domótica Hue, OBS, agenda y servidor MCP, en Python.
