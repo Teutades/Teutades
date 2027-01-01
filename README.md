@@ -6,7 +6,7 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-947-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-968-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-176-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-211-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
@@ -87,7 +87,107 @@ Sin buscadores, sin tutoriales en vídeo y sin IA: comunidad, paciencia y curios
 |:--|:--|
 | [📚 **Cursos-IA**](https://github.com/Teutades/Cursos-IA) | Repositorio con mis cursos y manuales de IA, su documentación y scripts: IA para el comercio de proximidad (400 h), IA para comercio y PYME (400 h, 70 % práctico) y arquitectura local de IA en Debian 13 con SuiteCRM, n8n y Ollama. 🔒 Privado: contiene material del profesor con respuestas. |
 | [🎓 **Cursos-IA-alumnado**](https://github.com/Teutades/Cursos-IA-alumnado) | Material público del alumnado, visible sin iniciar sesión: libros del alumno, presentaciones, ejercicios prácticos, exámenes y scripts de arquitectura local. Sin respuestas. |
-| [🎨 **Guías en castellano**](docs/terminos-diseno-ui.md) | Notas propias enlazadas desde el índice: [buscar y priorizar exploits](docs/buscar-exploits-cve.md), [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) y [cinco términos de diseño UI](docs/terminos-diseno-ui.md) y [AI Templates para Claude Code](docs/claude-code-templates.md) y [geolocalizar fotos con OSINT](docs/osint-geolocalizacion-fotos.md) y [Shannon, pentester con IA](docs/shannon-pentester-ia.md) y [cinco herramientas gratis autoalojadas](docs/herramientas-gratis-autoalojadas.md) y [Clover 35B con 8 GB de VRAM](docs/clover-35b-8gb.md) y [Soulshale, Minecraft en Rust](docs/soulshale-minecraft-rust.md) y [AgentVerse OS](docs/agentverse-os.md) y [cinco herramientas de seguridad para tu app](docs/cinco-herramientas-seguridad-app.md) y [Loyal 6GB, Qwen ternario](docs/loyal-6gb-qwen-ternario.md) y [Decepticon, red team con IA](docs/decepticon-red-team-ia.md) y [BlueTeam-Tools](docs/blueteam-tools.md) y [tres herramientas de privacidad y OPSEC](docs/tres-herramientas-privacidad-opsec.md) y [DeskBox, organizador de escritorio](docs/deskbox.md) y [JailbreakSkill, red team de IA](docs/jailbreakskill.md) y [OpenUltron, asistente de voz local](docs/openultron.md) y [Nemotron Cascade-3 30B-A3B](docs/nemotron-cascade-3.md) y [Eigent, multiagente de escritorio](docs/eigent.md) y [AgenticRL-Bench](docs/agenticrl-bench.md) y [Toolathlon-Gym](docs/toolathlon-gym.md) y [skills y plugins de Eigent](docs/eigent-skills-plugins.md) y [ARTEX, pentesting autónomo con IA](docs/artex.md) y [sudo + Vim: le diste un editor y le regalaste root](docs/sudo-vim-escalada-root.md) y [Neutrino-2, razonamiento local en 4,8 GB](docs/neutrino-2.md) y [Reverse API Engineer, webs sin API convertidas en cliente](docs/reverse-api-engineer.md) y [OSINT de antenas y redes móviles](https://github.com/Teutades/osint-antenas-moviles) y [ExifCleaner, limpiar metadatos antes de compartir](docs/exifcleaner.md) y [VoiceStudio, estudio de voz local](docs/voicestudio.md) y [book-to-skill, libros convertidos en skills de agente](docs/book-to-skill.md) y [Locally Uncensored, estudio de IA local todo en uno](docs/locally-uncensored.md) y [my-yt, YouTube autoalojado y cronológico](docs/my-yt.md) y [VGOD Dark Terminal, teatro de terminal y defensa SSH](docs/vgod-dark-terminal.md) y [App Privacy Policy Generator, políticas de privacidad para apps](docs/app-privacy-policy-generator.md) y [Boop, notificaciones autoalojadas al iPhone](docs/boop.md) y [Sellbird, agente de ventas con aprobación humana](docs/sellbird.md) y [Herramientas de IA para pentesting, cinco plataformas comerciales](docs/herramientas-ia-pentesting.md) y [Agent HUD, sesiones y cuotas de agentes en un panel](docs/agent-hud.md) y [Herdr, runtime de terminal para agentes de código](docs/herdr.md) y [PM Skills, gestión de producto para agentes](docs/pm-skills.md) y [Graphify, mapa del proyecto para agentes](docs/graphify.md) y [AG-UI, protocolo agente-interfaz](docs/ag-ui.md) y [Manual de vídeos animados con IA](docs/manual-videos-animados-con-ia.md) y [Harness², optimizar el sistema que rodea al modelo](docs/harness2.md) y [nueve alternativas abiertas para tu negocio](docs/alternativas-abiertas-negocio.md) y [Raea, vídeos y 3D escritos por tu agente en tu GPU](docs/raea.md) y [Craft Anything, reconstruir una web desde un enlace](docs/craft-anything.md) y [Claude-Red, habilidades ofensivas para Claude](docs/claude-red.md) y [Public APIs, casi 3.000 APIs gratuitas en una lista](docs/public-apis.md) y [n8n, automatización de flujos y agentes de IA autoalojable](docs/n8n.md) y [Plannotator, anotar el plan del agente antes de que escriba código](docs/plannotator.md) y [OpenClaw, agente personal autoalojado](docs/openclaw.md) y [Anything, buscar por el contenido del archivo](docs/anything.md) y [Open UI, referencias de interfaces reales](docs/open-ui.md) y [OfflineTune, música offline en Android](docs/offlinetune.md) y [DR Music Free, música y radio del mundo](docs/dr-music-android.md) y [EEnigmaPDF, editor PDF local en Android](docs/eenigmapdf.md) y [SpotMel, tu música unificada (fork pendiente)](docs/spotmel.md) y [Compartir AI, inglés conversando con IA (fork pendiente)](docs/compartir-ai.md) y [Shelfworn, tu colección como CDs en 3D](docs/shelfworn.md) y [Dots, Muse, Grok Bot y Claude Duet, agentes siempre activos](docs/agentes-siempre-activos.md) y [ChatGPT Skydive, manual completo del agente que maneja tu ordenador](docs/chatgpt-skydive.md) y [Bland AI, darle un teléfono a Claude Code: manual completo](docs/bland-telefono-claude-code.md) y [Claude Opus 5.6, Sonnet 5.6 y 3D Builds: manual completo](docs/claude-opus-5-6.md) y [Segundo cerebro compartido por tus IAs, patrón LLM Wiki: manual completo](docs/segundo-cerebro-llm-wiki.md) y [Dirt Town, el juego de 500 MB que pide una RTX 4070: manual completo](docs/dirt-town.md) y [Top 9 de modelos de IA al cierre de 2026 y la apuesta de 2027: manual completo](docs/top-9-modelos-ia-2026.md) y [Amazon Ergo, el modelo de pesos abiertos de Amazon: manual completo](docs/amazon-ergo.md) y [Kaggle, GPU gratis desde el navegador: manual completo](docs/kaggle-gpu-gratis.md). |
+| [🎨 **Guías en castellano**](#-guías-y-manuales-en-castellano) | 92 guías y manuales propios por temas, justo debajo. |
+
+## 🎨 Guías y manuales en castellano
+
+**92 guías y manuales propios**, escritos en castellano y enlazados por tema. Despliega la categoría que te interese: cada guía separa lo verificado de lo afirmado, con licencia, riesgos y encaje práctico.
+
+<details>
+<summary><b>🛡️ Ciberseguridad y pentesting</b> — 19 guías</summary>
+
+| Guía | Guía |
+|:--|:--|
+| [buscar y priorizar exploits](docs/buscar-exploits-cve.md) | [tres proyectos de ciberseguridad](docs/tres-proyectos-ciberseguridad.md) |
+| [geolocalizar fotos con OSINT](docs/osint-geolocalizacion-fotos.md) | [Shannon, pentester con IA](docs/shannon-pentester-ia.md) |
+| [cinco herramientas de seguridad para tu app](docs/cinco-herramientas-seguridad-app.md) | [Decepticon, red team con IA](docs/decepticon-red-team-ia.md) |
+| [BlueTeam-Tools](docs/blueteam-tools.md) | [tres herramientas de privacidad y OPSEC](docs/tres-herramientas-privacidad-opsec.md) |
+| [JailbreakSkill, red team de IA](docs/jailbreakskill.md) | [ARTEX, pentesting autónomo con IA](docs/artex.md) |
+| [sudo + Vim: le diste un editor y le regalaste root](docs/sudo-vim-escalada-root.md) | [OSINT de antenas y redes móviles](https://github.com/Teutades/osint-antenas-moviles) |
+| [ExifCleaner, limpiar metadatos antes de compartir](docs/exifcleaner.md) | [VGOD Dark Terminal, teatro de terminal y defensa SSH](docs/vgod-dark-terminal.md) |
+| [App Privacy Policy Generator, políticas de privacidad para apps](docs/app-privacy-policy-generator.md) | [Herramientas de IA para pentesting, cinco plataformas comerciales](docs/herramientas-ia-pentesting.md) |
+| [Claude-Red, habilidades ofensivas para Claude](docs/claude-red.md) | [Blood Browser, navegador aislado para agentes](docs/blood-browser.md) |
+| [Thowi MCP Auth, autenticación para servidores MCP](docs/thowi-mcp-auth.md) |  |
+
+</details>
+
+<details>
+<summary><b>🤖 IA local y modelos</b> — 10 guías</summary>
+
+| Guía | Guía |
+|:--|:--|
+| [Clover 35B con 8 GB de VRAM](docs/clover-35b-8gb.md) | [Loyal 6GB, Qwen ternario](docs/loyal-6gb-qwen-ternario.md) |
+| [Nemotron Cascade-3 30B-A3B](docs/nemotron-cascade-3.md) | [Neutrino-2, razonamiento local en 4,8 GB](docs/neutrino-2.md) |
+| [Locally Uncensored, estudio de IA local todo en uno](docs/locally-uncensored.md) | [Top 9 de modelos de IA al cierre de 2026 y la apuesta de 2027: manual completo](docs/top-9-modelos-ia-2026.md) |
+| [Amazon Ergo, el modelo de pesos abiertos de Amazon: manual completo](docs/amazon-ergo.md) | [Kaggle, GPU gratis desde el navegador: manual completo](docs/kaggle-gpu-gratis.md) |
+| [GoLLM API, modelos de lenguaje desde Go](docs/gollm-api.md) | [Universal GPU Unlock, Tensor Cores sin flashear la VBIOS](docs/universal-gpu-unlock.md) |
+
+</details>
+
+<details>
+<summary><b>🧠 Agentes, skills y arneses</b> — 31 guías</summary>
+
+| Guía | Guía |
+|:--|:--|
+| [AgentVerse OS](docs/agentverse-os.md) | [OpenUltron, asistente de voz local](docs/openultron.md) |
+| [Eigent, multiagente de escritorio](docs/eigent.md) | [AgenticRL-Bench](docs/agenticrl-bench.md) |
+| [Toolathlon-Gym](docs/toolathlon-gym.md) | [skills y plugins de Eigent](docs/eigent-skills-plugins.md) |
+| [book-to-skill, libros convertidos en skills de agente](docs/book-to-skill.md) | [Sellbird, agente de ventas con aprobación humana](docs/sellbird.md) |
+| [Agent HUD, sesiones y cuotas de agentes en un panel](docs/agent-hud.md) | [Herdr, runtime de terminal para agentes de código](docs/herdr.md) |
+| [PM Skills, gestión de producto para agentes](docs/pm-skills.md) | [Graphify, mapa del proyecto para agentes](docs/graphify.md) |
+| [AG-UI, protocolo agente-interfaz](docs/ag-ui.md) | [Harness², optimizar el sistema que rodea al modelo](docs/harness2.md) |
+| [Plannotator, anotar el plan del agente antes de que escriba código](docs/plannotator.md) | [OpenClaw, agente personal autoalojado](docs/openclaw.md) |
+| [Dots, Muse, Grok Bot y Claude Duet, agentes siempre activos](docs/agentes-siempre-activos.md) | [ChatGPT Skydive, manual completo del agente que maneja tu ordenador](docs/chatgpt-skydive.md) |
+| [Bland AI, darle un teléfono a Claude Code: manual completo](docs/bland-telefono-claude-code.md) | [Claude Opus 5.6, Sonnet 5.6 y 3D Builds: manual completo](docs/claude-opus-5-6.md) |
+| [Segundo cerebro compartido por tus IAs, patrón LLM Wiki: manual completo](docs/segundo-cerebro-llm-wiki.md) | [Blood, lenguaje de sistemas pensado para agentes de IA](docs/blood.md) |
+| [CLI-Anything, que tu agente maneje GIMP, Blender u OBS](docs/cli-anything.md) | [Console Skill, portar juegos de PS2 a PC con Claude](docs/console-skill.md) |
+| [Coucou, vigilar y aprobar agentes de código](docs/coucou.md) | [DeepSeek Harness, el arnés de agente donde todo es un plugin](docs/deepseek-harness.md) |
+| [ECC, agentes especializados y skills reutilizables](docs/ecc.md) | [find-skills, la skill que encuentra las demás](docs/find-skills.md) |
+| [GoOpenCode, agente de código en Go](docs/gopencode.md) | [Wondel.ai Skills, diseño UX/UI como skills de agente](docs/wondelai-skills-ux.md) |
+| [zerolang, agentes que escriben código máquina](docs/zerolang.md) |  |
+
+</details>
+
+<details>
+<summary><b>🎬 Vídeo, voz y creatividad</b> — 8 guías</summary>
+
+| Guía | Guía |
+|:--|:--|
+| [Soulshale, Minecraft en Rust](docs/soulshale-minecraft-rust.md) | [VoiceStudio, estudio de voz local](docs/voicestudio.md) |
+| [Manual de vídeos animados con IA](docs/manual-videos-animados-con-ia.md) | [Raea, vídeos y 3D escritos por tu agente en tu GPU](docs/raea.md) |
+| [Craft Anything, reconstruir una web desde un enlace](docs/craft-anything.md) | [Shelfworn, tu colección como CDs en 3D](docs/shelfworn.md) |
+| [Dirt Town, el juego de 500 MB que pide una RTX 4070: manual completo](docs/dirt-town.md) | [Cinco complementos de Godot 4 para un mundo abierto](docs/godot-mundo-abierto.md) |
+
+</details>
+
+<details>
+<summary><b>🧰 Utilidades y autoalojado</b> — 18 guías</summary>
+
+| Guía | Guía |
+|:--|:--|
+| [cinco herramientas gratis autoalojadas](docs/herramientas-gratis-autoalojadas.md) | [DeskBox, organizador de escritorio](docs/deskbox.md) |
+| [my-yt, YouTube autoalojado y cronológico](docs/my-yt.md) | [Boop, notificaciones autoalojadas al iPhone](docs/boop.md) |
+| [nueve alternativas abiertas para tu negocio](docs/alternativas-abiertas-negocio.md) | [Anything, buscar por el contenido del archivo](docs/anything.md) |
+| [OfflineTune, música offline en Android](docs/offlinetune.md) | [DR Music Free, música y radio del mundo](docs/dr-music-android.md) |
+| [EEnigmaPDF, editor PDF local en Android](docs/eenigmapdf.md) | [SpotMel, tu música unificada (fork pendiente)](docs/spotmel.md) |
+| [Compartir AI, inglés conversando con IA (fork pendiente)](docs/compartir-ai.md) | [GleamOS, sistema operativo experimental](docs/gleamos.md) |
+| [OpenMAIC, aula interactiva multiagente con IA](docs/openmaic.md) | [Pizarra con Turso, datos compartidos en tiempo real](docs/pizarra-turso.md) |
+| [Rattle, herramienta de la colección](docs/rattle.md) | [Seis apps gratuitas que sustituyen suscripciones](docs/seis-apps-gratis-locales.md) |
+| [ThowiShell, terminal de la colección](docs/thowishell.md) | [Wav32, audio en ESP32](docs/wav32.md) |
+
+</details>
+
+<details>
+<summary><b>💻 Desarrollo, diseño y datos</b> — 6 guías</summary>
+
+| Guía | Guía |
+|:--|:--|
+| [cinco términos de diseño UI](docs/terminos-diseno-ui.md) | [AI Templates para Claude Code](docs/claude-code-templates.md) |
+| [Reverse API Engineer, webs sin API convertidas en cliente](docs/reverse-api-engineer.md) | [Public APIs, casi 3.000 APIs gratuitas en una lista](docs/public-apis.md) |
+| [n8n, automatización de flujos y agentes de IA autoalojable](docs/n8n.md) | [Open UI, referencias de interfaces reales](docs/open-ui.md) |
+
+</details>
+
 
 ## 🎲 ¿Por dónde quieres empezar?
 
