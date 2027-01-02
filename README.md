@@ -112,7 +112,7 @@ Sin buscadores, sin tutoriales en vídeo y sin IA: comunidad, paciencia y curios
 </details>
 
 <details>
-<summary><b>🤖 IA local y modelos</b> — 10 guías</summary>
+<summary><b>🤖 IA local y modelos</b> — 11 guías</summary>
 
 | Guía | Guía |
 |:--|:--|
@@ -121,6 +121,7 @@ Sin buscadores, sin tutoriales en vídeo y sin IA: comunidad, paciencia y curios
 | [Locally Uncensored, estudio de IA local todo en uno](docs/locally-uncensored.md) | [Top 9 de modelos de IA al cierre de 2026 y la apuesta de 2027: manual completo](docs/top-9-modelos-ia-2026.md) |
 | [Amazon Ergo, el modelo de pesos abiertos de Amazon: manual completo](docs/amazon-ergo.md) | [Kaggle, GPU gratis desde el navegador: manual completo](docs/kaggle-gpu-gratis.md) |
 | [GoLLM API, modelos de lenguaje desde Go](docs/gollm-api.md) | [Universal GPU Unlock, Tensor Cores sin flashear la VBIOS](docs/universal-gpu-unlock.md) |
+| [Qwen3.5-2B de HauhauCS, multimodal en 1,27 GB](docs/qwen35-2b-hauhaucs.md) |  |
 
 </details>
 
