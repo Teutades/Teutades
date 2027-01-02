@@ -6,7 +6,7 @@
 
 > «Enseñar a los niños el uso de software libre en las escuelas, formar individuos con sentido de libertad».
 
-<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-968-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Teutades?tab=repositories"><img src="https://img.shields.io/badge/Repositorios_p%C3%BAblicos-970-00c853?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios públicos" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Aartificial-intelligence"><img src="https://img.shields.io/badge/Inteligencia_artificial-176-7c4dff?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligencia artificial" /></a>
 <a href="https://github.com/Teutades?tab=repositories&q=topic%3Acybersecurity"><img src="https://img.shields.io/badge/Ciberseguridad-211-ff5252?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Ciberseguridad" /></a>
 <img src="https://img.shields.io/badge/Descripciones-en_espa%C3%B1ol-ffb300?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Descripciones en español" />
@@ -154,7 +154,8 @@ Sin buscadores, sin tutoriales en vídeo y sin IA: comunidad, paciencia y curios
 | Guía | Guía |
 |:--|:--|
 | [Soulshale, Minecraft en Rust](docs/soulshale-minecraft-rust.md) | [VoiceStudio, estudio de voz local](docs/voicestudio.md) |
-| [Manual de vídeos animados con IA](docs/manual-videos-animados-con-ia.md) | [Raea, vídeos y 3D escritos por tu agente en tu GPU](docs/raea.md) |
+| [Manual de vídeos animados con IA](docs/manual-videos-animados-con-ia.md) · [repo](https://github.com/Teutades/manual-videos-animados-con-ia) | [Raea, vídeos y 3D escritos por tu agente en tu GPU](docs/raea.md) |
+| [Manuales técnicos en castellano, 17 manuales](docs/manuales-it-hub.md) · [repo](https://github.com/Teutades/manuales-it-hub) | |
 | [Craft Anything, reconstruir una web desde un enlace](docs/craft-anything.md) | [Shelfworn, tu colección como CDs en 3D](docs/shelfworn.md) |
 | [Dirt Town, el juego de 500 MB que pide una RTX 4070: manual completo](docs/dirt-town.md) | [Cinco complementos de Godot 4 para un mundo abierto](docs/godot-mundo-abierto.md) |
 
